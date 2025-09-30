@@ -1,0 +1,2001 @@
+Order_ID,Order_Date,Order_Time,Customer_Area,Dish_Name,Delivery_Time(mins),Rating,Price
+1001,2025-04-13,14:20,City Center,Salad,13,5.0,160
+1002,2025-03-16,01:27,Downtown,Salad,25,4.6,160
+1003,2025-03-17,22:17,Uptown,Kebab,36,4.3,200
+1004,2025-04-02,11:39,Downtown,Biryani,31,4.6,200
+1005,2025-04-11,10:46,City Center,Taco,10,5.0,120
+1006,2025-01-02,22:43,Downtown,Kebab,29,4.3,120
+1007,2025-03-19,18:24,Downtown,Salad,26,5.0,160
+1008,2025-01-04,11:42,Riverside,Kebab,45,4.2,120
+1009,2025-03-28,21:15,City Center,Salad,25,5.0,200
+1010,2025-01-24,03:36,Downtown,Kebab,22,4.6,160
+1011,2025-03-30,08:40,Suburbs,Kebab,53,3.6,250
+1012,2025-01-05,03:50,Suburbs,Kebab,50,4.3,160
+1013,2025-02-17,08:22,Downtown,Salad,37,5.0,160
+1014,2025-02-04,16:00,Downtown,Biryani,32,5.0,250
+1015,2025-04-13,13:14,Uptown,Paneer Butter Masala,36,4.4,160
+1016,2025-04-06,08:04,Downtown,Noodles,42,4.6,300
+1017,2025-02-11,09:16,Downtown,Sandwich,32,4.7,160
+1018,2025-01-30,22:34,Downtown,Taco,27,5.0,120
+1019,2025-01-27,10:32,Riverside,Fried Rice,33,4.4,200
+1020,2025-03-03,20:48,City Center,Kebab,16,5.0,160
+1021,2025-03-29,20:56,Uptown,Pizza,29,4.4,250
+1022,2025-01-03,18:56,City Center,Salad,22,4.8,200
+1023,2025-02-23,14:14,Downtown,Pizza,41,4.7,200
+1024,2025-03-31,23:59,Suburbs,Taco,41,4.6,250
+1025,2025-01-24,14:43,Industrial Zone,Sushi,47,4.1,300
+1026,2025-02-28,22:29,Suburbs,Biryani,61,3.9,120
+1027,2025-03-08,02:26,Downtown,Taco,34,4.2,200
+1028,2025-03-23,14:31,City Center,Kebab,15,5.0,200
+1029,2025-02-11,04:22,Suburbs,Paneer Butter Masala,48,4.2,160
+1030,2025-01-01,22:07,Industrial Zone,Sandwich,57,4.0,160
+1031,2025-04-09,13:35,Riverside,Pasta,42,4.4,250
+1032,2025-03-16,01:43,Suburbs,Biryani,52,3.9,350
+1033,2025-01-18,14:37,Uptown,Sushi,37,4.4,160
+1034,2025-03-09,13:20,Uptown,Pasta,46,3.9,250
+1035,2025-02-02,11:27,City Center,Biryani,11,5.0,200
+1036,2025-04-12,23:08,Uptown,Salad,45,4.4,200
+1037,2025-01-28,14:38,Uptown,Sandwich,35,4.0,200
+1038,2025-03-05,17:52,City Center,Kebab,20,5.0,120
+1039,2025-01-24,22:52,Uptown,Sandwich,38,4.4,120
+1040,2025-03-26,15:27,Riverside,Biryani,41,3.9,350
+1041,2025-02-27,22:26,Suburbs,Salad,53,3.5,200
+1042,2025-01-27,08:09,Riverside,Pizza,43,4.9,160
+1043,2025-01-26,15:20,Suburbs,Kebab,52,5.0,250
+1044,2025-03-06,08:31,Downtown,Kebab,17,5.0,250
+1045,2025-02-20,09:34,Industrial Zone,Sushi,51,4.0,120
+1046,2025-03-11,17:57,Uptown,Sandwich,48,4.1,160
+1047,2025-01-05,18:46,City Center,Pasta,35,4.2,120
+1048,2025-01-16,04:28,Industrial Zone,Paneer Butter Masala,63,3.3,160
+1049,2025-04-02,18:01,City Center,Sandwich,36,4.2,120
+1050,2025-01-01,13:21,Downtown,Sushi,37,4.9,160
+1051,2025-01-16,20:12,Suburbs,Sandwich,37,5.0,160
+1052,2025-01-16,16:36,City Center,Kebab,25,5.0,200
+1053,2025-03-31,07:53,Uptown,Taco,32,3.9,250
+1054,2025-01-10,18:43,City Center,Paneer Butter Masala,22,5.0,300
+1055,2025-03-10,08:35,Suburbs,Taco,57,4.0,250
+1056,2025-02-04,06:19,City Center,Biryani,25,5.0,300
+1057,2025-02-09,17:46,City Center,Kebab,24,4.6,120
+1058,2025-01-08,10:04,Riverside,Paneer Butter Masala,30,4.4,200
+1059,2025-02-27,18:18,Riverside,Pasta,43,4.2,200
+1060,2025-04-11,07:36,Suburbs,Biryani,47,4.1,200
+1061,2025-04-13,01:35,Downtown,Sandwich,36,4.1,250
+1062,2025-04-09,14:32,Downtown,Pizza,40,4.3,160
+1063,2025-02-28,17:22,Downtown,Kebab,33,4.5,250
+1064,2025-02-21,14:10,Uptown,Sandwich,37,4.2,200
+1065,2025-03-26,19:34,Suburbs,Taco,47,3.8,120
+1066,2025-04-05,10:33,Uptown,Taco,50,4.1,350
+1067,2025-01-09,18:17,Riverside,Pizza,36,4.5,300
+1068,2025-03-07,00:28,City Center,Biryani,30,4.7,300
+1069,2025-01-17,08:30,Industrial Zone,Pasta,65,3.2,200
+1070,2025-04-18,20:05,Suburbs,Paneer Butter Masala,45,4.2,200
+1071,2025-02-27,07:55,Suburbs,Fried Rice,54,4.3,160
+1072,2025-03-04,23:12,City Center,Pizza,23,4.9,120
+1073,2025-04-09,23:45,City Center,Pizza,18,5.0,250
+1074,2025-04-28,21:22,Industrial Zone,Fried Rice,53,3.7,120
+1075,2025-04-27,17:11,City Center,Pasta,10,5.0,200
+1076,2025-04-02,14:28,Industrial Zone,Noodles,57,4.4,160
+1077,2025-03-25,07:40,Suburbs,Biryani,53,4.4,200
+1078,2025-02-25,13:17,Riverside,Sandwich,39,4.3,300
+1079,2025-04-06,21:02,City Center,Sandwich,17,5.0,300
+1080,2025-02-18,01:44,Uptown,Pizza,38,5.0,250
+1081,2025-01-03,17:26,Suburbs,Sandwich,42,4.7,160
+1082,2025-03-14,00:00,Industrial Zone,Pasta,60,3.3,250
+1083,2025-04-02,01:34,City Center,Paneer Butter Masala,10,5.0,300
+1084,2025-02-19,04:27,Riverside,Kebab,48,4.1,200
+1085,2025-04-22,12:46,City Center,Sandwich,33,4.9,160
+1086,2025-02-07,12:43,Industrial Zone,Burger,41,4.8,200
+1087,2025-03-04,22:11,Uptown,Pizza,32,5.0,250
+1088,2025-02-20,01:20,Industrial Zone,Pasta,64,3.5,250
+1089,2025-03-25,16:23,City Center,Sushi,10,5.0,250
+1090,2025-04-22,01:50,City Center,Taco,10,5.0,250
+1091,2025-01-04,05:59,Suburbs,Fried Rice,47,4.4,250
+1092,2025-02-19,01:00,City Center,Biryani,17,5.0,160
+1093,2025-01-22,23:48,Uptown,Sandwich,24,4.8,200
+1094,2025-03-19,18:16,City Center,Fried Rice,22,5.0,160
+1095,2025-02-17,05:36,Downtown,Pizza,31,4.4,350
+1096,2025-02-16,10:38,Industrial Zone,Paneer Butter Masala,56,4.4,250
+1097,2025-01-26,08:45,City Center,Biryani,26,4.9,200
+1098,2025-04-21,21:37,Uptown,Biryani,29,4.6,250
+1099,2025-01-28,11:53,Suburbs,Pizza,42,3.9,120
+1100,2025-01-17,20:35,Uptown,Paneer Butter Masala,35,5.0,120
+1101,2025-04-21,00:33,Suburbs,Salad,39,4.3,160
+1102,2025-01-06,11:31,Suburbs,Burger,47,3.5,160
+1103,2025-02-02,11:01,Downtown,Sushi,24,4.7,160
+1104,2025-03-03,05:49,City Center,Taco,28,4.8,120
+1105,2025-04-28,14:40,Uptown,Sushi,40,4.4,200
+1106,2025-01-08,17:29,Downtown,Kebab,22,5.0,250
+1107,2025-01-12,09:18,Suburbs,Sushi,38,4.5,200
+1108,2025-04-17,04:18,City Center,Burger,38,3.7,200
+1109,2025-01-02,00:12,Suburbs,Pasta,54,3.5,250
+1110,2025-03-16,15:10,Uptown,Taco,34,4.6,300
+1111,2025-03-01,03:55,Uptown,Sandwich,37,4.5,160
+1112,2025-02-04,08:32,Suburbs,Sushi,52,4.2,250
+1113,2025-02-04,12:04,City Center,Biryani,24,5.0,200
+1114,2025-04-19,17:45,Downtown,Salad,44,4.1,300
+1115,2025-02-07,17:26,Uptown,Pizza,38,4.3,200
+1116,2025-03-19,13:40,Industrial Zone,Biryani,36,5.0,160
+1117,2025-02-20,09:13,City Center,Pizza,29,4.7,250
+1118,2025-02-07,18:40,Suburbs,Noodles,60,3.8,300
+1119,2025-04-07,19:01,Riverside,Pasta,58,3.4,200
+1120,2025-01-08,21:24,Uptown,Pasta,43,4.6,250
+1121,2025-04-25,21:55,Suburbs,Noodles,39,4.2,350
+1122,2025-02-07,19:17,Uptown,Paneer Butter Masala,37,5.0,250
+1123,2025-04-21,13:47,Suburbs,Kebab,62,3.8,350
+1124,2025-03-13,02:06,City Center,Kebab,16,5.0,120
+1125,2025-03-19,21:59,Riverside,Noodles,32,4.6,350
+1126,2025-04-20,06:59,City Center,Fried Rice,12,4.9,160
+1127,2025-01-15,11:00,Downtown,Sandwich,38,4.2,120
+1128,2025-02-10,09:34,Uptown,Paneer Butter Masala,34,4.8,160
+1129,2025-02-03,05:46,Uptown,Noodles,39,3.8,160
+1130,2025-04-27,19:44,Downtown,Noodles,21,5.0,350
+1131,2025-02-18,02:27,Uptown,Kebab,25,4.9,160
+1132,2025-04-06,19:24,Downtown,Biryani,31,4.6,160
+1133,2025-01-29,22:08,City Center,Salad,10,5.0,250
+1134,2025-04-24,03:13,Uptown,Pizza,45,3.4,160
+1135,2025-01-01,21:27,Riverside,Taco,33,4.9,300
+1136,2025-02-03,23:23,Riverside,Taco,43,4.0,250
+1137,2025-03-06,05:12,Downtown,Salad,30,4.2,200
+1138,2025-04-21,20:52,City Center,Pizza,35,4.7,300
+1139,2025-03-29,18:21,Suburbs,Noodles,45,3.8,160
+1140,2025-03-23,00:06,Suburbs,Pizza,50,3.6,200
+1141,2025-01-02,13:34,Suburbs,Noodles,42,3.8,200
+1142,2025-01-12,04:20,Downtown,Fried Rice,15,5.0,350
+1143,2025-03-27,23:07,City Center,Paneer Butter Masala,24,4.9,200
+1144,2025-04-06,12:00,Uptown,Pizza,38,3.8,250
+1145,2025-04-13,20:24,City Center,Noodles,13,5.0,350
+1146,2025-04-08,13:24,City Center,Burger,32,4.6,200
+1147,2025-02-03,17:20,Uptown,Sushi,32,4.8,120
+1148,2025-03-26,00:26,Industrial Zone,Sushi,47,4.4,250
+1149,2025-02-22,07:34,Suburbs,Pizza,33,4.1,200
+1150,2025-03-05,02:09,City Center,Noodles,20,5.0,350
+1151,2025-02-28,13:26,Suburbs,Sushi,64,3.4,350
+1152,2025-03-10,22:15,Downtown,Pasta,20,5.0,300
+1153,2025-03-22,15:57,Industrial Zone,Noodles,64,3.3,120
+1154,2025-03-14,04:55,Suburbs,Fried Rice,54,4.4,200
+1155,2025-02-04,02:10,City Center,Kebab,13,5.0,200
+1156,2025-01-19,17:47,Riverside,Pizza,29,4.6,200
+1157,2025-03-29,05:38,Suburbs,Sandwich,54,4.2,250
+1158,2025-03-13,07:45,Uptown,Noodles,42,4.3,120
+1159,2025-04-27,02:16,City Center,Salad,31,4.6,300
+1160,2025-01-18,10:14,City Center,Salad,18,5.0,120
+1161,2025-02-06,19:54,Downtown,Taco,41,3.6,300
+1162,2025-01-04,22:52,Suburbs,Burger,26,5.0,300
+1163,2025-03-07,05:10,Uptown,Burger,41,4.3,250
+1164,2025-02-08,13:33,Downtown,Pizza,25,4.0,250
+1165,2025-02-25,21:02,Downtown,Fried Rice,32,3.9,250
+1166,2025-02-18,00:02,Uptown,Salad,27,4.4,160
+1167,2025-01-25,07:11,City Center,Fried Rice,20,4.7,120
+1168,2025-02-28,01:00,Downtown,Kebab,37,4.4,350
+1169,2025-01-11,18:05,Suburbs,Fried Rice,47,4.1,200
+1170,2025-04-03,22:13,Suburbs,Paneer Butter Masala,46,4.0,120
+1171,2025-01-03,00:53,Industrial Zone,Pizza,75,3.3,200
+1172,2025-04-16,06:58,Suburbs,Pizza,50,3.9,160
+1173,2025-04-30,14:52,Uptown,Fried Rice,18,4.8,160
+1174,2025-01-29,20:18,Industrial Zone,Kebab,54,3.8,350
+1175,2025-01-11,15:54,Downtown,Kebab,18,4.8,250
+1176,2025-03-31,15:13,City Center,Kebab,22,5.0,350
+1177,2025-03-08,17:43,Suburbs,Noodles,51,4.2,200
+1178,2025-03-21,19:51,Downtown,Noodles,33,4.8,300
+1179,2025-03-30,19:53,City Center,Noodles,16,5.0,300
+1180,2025-02-27,12:40,City Center,Taco,23,4.8,120
+1181,2025-01-02,09:48,Uptown,Taco,41,3.6,120
+1182,2025-04-08,11:39,City Center,Biryani,18,4.8,120
+1183,2025-04-15,20:47,Riverside,Kebab,44,4.3,120
+1184,2025-03-09,15:15,Suburbs,Burger,54,4.2,200
+1185,2025-01-22,07:53,City Center,Burger,24,4.7,120
+1186,2025-01-11,17:36,Downtown,Biryani,29,4.3,350
+1187,2025-04-09,06:36,Riverside,Taco,35,4.8,300
+1188,2025-02-16,16:13,Downtown,Noodles,28,4.3,350
+1189,2025-03-21,14:28,Suburbs,Sushi,45,4.7,160
+1190,2025-02-27,15:33,Downtown,Biryani,30,4.6,200
+1191,2025-01-15,08:11,Uptown,Salad,32,4.4,120
+1192,2025-01-08,09:50,Uptown,Burger,41,4.8,120
+1193,2025-02-22,06:17,Suburbs,Fried Rice,36,4.7,200
+1194,2025-02-17,16:56,City Center,Sushi,10,5.0,250
+1195,2025-01-11,18:07,Uptown,Salad,51,3.8,200
+1196,2025-04-21,10:06,Suburbs,Noodles,54,4.0,250
+1197,2025-01-08,12:58,Uptown,Salad,33,4.6,200
+1198,2025-04-02,11:12,Suburbs,Burger,49,3.3,120
+1199,2025-03-18,09:48,City Center,Sushi,27,4.4,300
+1200,2025-04-16,14:46,Suburbs,Salad,59,4.0,120
+1201,2025-01-06,18:16,City Center,Fried Rice,27,4.9,250
+1202,2025-03-03,18:27,Downtown,Noodles,46,4.1,200
+1203,2025-01-06,22:17,Suburbs,Biryani,61,3.5,200
+1204,2025-01-12,15:08,Uptown,Biryani,27,4.6,250
+1205,2025-02-24,04:47,Uptown,Burger,40,3.6,200
+1206,2025-01-28,12:34,Suburbs,Sushi,56,3.8,250
+1207,2025-03-02,00:23,Uptown,Pasta,42,4.5,200
+1208,2025-02-19,15:46,Suburbs,Pasta,47,4.0,250
+1209,2025-03-20,15:31,Uptown,Paneer Butter Masala,25,4.3,200
+1210,2025-01-21,15:10,Downtown,Paneer Butter Masala,33,4.7,160
+1211,2025-02-13,08:45,Industrial Zone,Taco,49,4.0,200
+1212,2025-04-28,06:20,Uptown,Salad,50,4.3,120
+1213,2025-01-17,14:50,Downtown,Kebab,36,4.0,160
+1214,2025-02-09,07:39,City Center,Taco,10,5.0,120
+1215,2025-01-14,09:51,Uptown,Paneer Butter Masala,28,4.9,200
+1216,2025-01-08,16:11,Suburbs,Sushi,54,4.3,200
+1217,2025-04-23,02:35,Riverside,Sushi,37,4.4,160
+1218,2025-01-02,16:08,Uptown,Pasta,37,4.3,160
+1219,2025-04-11,18:02,Downtown,Pizza,43,4.5,200
+1220,2025-04-24,20:39,Suburbs,Burger,35,4.7,200
+1221,2025-01-23,21:57,City Center,Pasta,14,5.0,250
+1222,2025-04-24,22:44,City Center,Salad,18,4.9,350
+1223,2025-02-16,20:16,Riverside,Paneer Butter Masala,39,4.4,160
+1224,2025-01-26,05:02,Suburbs,Kebab,49,3.9,350
+1225,2025-01-01,19:30,Industrial Zone,Sandwich,61,4.3,160
+1226,2025-03-07,16:49,Suburbs,Fried Rice,45,4.2,160
+1227,2025-03-16,22:27,Suburbs,Sushi,57,3.3,300
+1228,2025-03-23,06:36,Suburbs,Biryani,45,4.5,160
+1229,2025-03-12,12:04,Downtown,Kebab,39,5.0,200
+1230,2025-04-03,05:04,Uptown,Biryani,49,4.4,250
+1231,2025-02-15,17:06,Uptown,Salad,16,5.0,120
+1232,2025-01-26,11:04,Downtown,Burger,16,5.0,200
+1233,2025-02-12,15:43,Uptown,Burger,37,5.0,300
+1234,2025-04-17,16:54,Riverside,Sandwich,37,4.6,350
+1235,2025-01-15,05:23,Industrial Zone,Sushi,51,3.8,250
+1236,2025-04-27,08:13,Downtown,Kebab,14,5.0,250
+1237,2025-01-18,00:01,Downtown,Pasta,30,5.0,120
+1238,2025-04-18,17:42,Uptown,Taco,43,4.0,160
+1239,2025-02-25,00:35,Uptown,Sushi,37,4.9,120
+1240,2025-04-16,09:18,Industrial Zone,Taco,56,4.6,200
+1241,2025-01-26,08:40,Suburbs,Salad,57,3.7,350
+1242,2025-03-21,17:52,Downtown,Sandwich,38,4.1,300
+1243,2025-02-08,20:25,Riverside,Biryani,33,5.0,200
+1244,2025-02-16,08:02,Riverside,Pizza,38,4.4,120
+1245,2025-01-15,06:58,Suburbs,Noodles,43,3.8,200
+1246,2025-01-25,12:49,Downtown,Taco,23,5.0,200
+1247,2025-02-08,07:38,Industrial Zone,Kebab,58,4.2,160
+1248,2025-02-01,19:50,Suburbs,Pasta,43,3.9,160
+1249,2025-02-10,16:38,City Center,Pizza,25,5.0,120
+1250,2025-02-01,02:28,Downtown,Salad,33,5.0,160
+1251,2025-01-03,05:41,Suburbs,Taco,36,4.0,350
+1252,2025-03-28,01:55,City Center,Kebab,32,4.8,160
+1253,2025-04-16,07:25,Uptown,Taco,30,5.0,250
+1254,2025-03-25,08:34,Industrial Zone,Taco,46,4.0,350
+1255,2025-04-14,21:11,Uptown,Fried Rice,30,4.8,160
+1256,2025-03-13,13:19,City Center,Kebab,27,5.0,120
+1257,2025-04-07,01:53,Downtown,Fried Rice,15,5.0,200
+1258,2025-01-23,20:19,Riverside,Sushi,39,4.7,350
+1259,2025-04-11,04:03,Downtown,Pizza,30,4.6,200
+1260,2025-03-29,02:13,City Center,Taco,17,5.0,200
+1261,2025-03-07,14:18,Suburbs,Burger,48,4.3,350
+1262,2025-03-07,13:12,Uptown,Pizza,35,4.8,250
+1263,2025-02-23,03:57,City Center,Biryani,15,5.0,200
+1264,2025-03-09,08:56,Downtown,Kebab,26,4.9,200
+1265,2025-01-31,14:05,Riverside,Kebab,40,4.3,200
+1266,2025-01-31,16:50,Suburbs,Burger,42,4.2,350
+1267,2025-01-31,17:59,Downtown,Taco,25,4.7,120
+1268,2025-03-03,14:42,City Center,Kebab,34,5.0,160
+1269,2025-04-11,23:02,Downtown,Pasta,37,4.6,250
+1270,2025-04-11,12:47,City Center,Taco,10,5.0,160
+1271,2025-03-27,08:29,Downtown,Noodles,40,4.2,200
+1272,2025-03-28,15:00,Downtown,Sandwich,33,4.9,160
+1273,2025-04-11,02:52,City Center,Pizza,22,4.6,200
+1274,2025-02-21,03:02,City Center,Pasta,18,5.0,250
+1275,2025-04-09,09:13,Suburbs,Pizza,57,3.4,200
+1276,2025-01-29,18:40,Riverside,Paneer Butter Masala,46,3.9,300
+1277,2025-04-29,13:21,Downtown,Sushi,40,4.9,120
+1278,2025-03-29,19:56,City Center,Kebab,38,4.4,120
+1279,2025-03-28,00:42,Suburbs,Biryani,37,4.1,160
+1280,2025-01-15,20:34,Suburbs,Kebab,39,3.7,200
+1281,2025-04-28,22:55,City Center,Paneer Butter Masala,26,5.0,200
+1282,2025-02-19,16:02,City Center,Pasta,27,5.0,200
+1283,2025-03-03,12:46,Industrial Zone,Sandwich,54,3.5,120
+1284,2025-01-13,02:39,Suburbs,Kebab,49,3.7,120
+1285,2025-04-14,14:05,Uptown,Fried Rice,31,4.4,350
+1286,2025-02-13,21:51,Uptown,Pizza,25,5.0,300
+1287,2025-04-29,00:38,Riverside,Fried Rice,57,4.0,160
+1288,2025-01-08,05:01,Suburbs,Taco,56,3.5,160
+1289,2025-04-02,12:49,City Center,Pasta,17,5.0,200
+1290,2025-03-29,17:47,Suburbs,Noodles,54,4.2,250
+1291,2025-04-28,00:18,City Center,Taco,30,4.7,200
+1292,2025-01-08,06:01,Suburbs,Salad,54,3.5,350
+1293,2025-04-14,20:47,Riverside,Burger,42,3.8,250
+1294,2025-04-13,15:22,Suburbs,Fried Rice,46,4.1,250
+1295,2025-02-23,17:15,Suburbs,Fried Rice,47,4.2,160
+1296,2025-04-25,16:54,Uptown,Biryani,49,3.9,300
+1297,2025-04-09,19:37,Downtown,Sandwich,26,4.4,200
+1298,2025-03-12,08:35,Uptown,Biryani,37,4.2,200
+1299,2025-01-04,12:45,Uptown,Burger,33,4.6,160
+1300,2025-03-04,03:30,City Center,Kebab,27,5.0,250
+1301,2025-03-05,00:18,Uptown,Pasta,38,4.2,160
+1302,2025-03-04,18:56,Suburbs,Noodles,54,4.2,160
+1303,2025-02-02,06:40,Suburbs,Pasta,45,4.3,200
+1304,2025-03-19,02:03,Downtown,Fried Rice,32,4.6,160
+1305,2025-04-17,04:13,Suburbs,Sushi,32,4.7,350
+1306,2025-02-11,09:06,Uptown,Biryani,30,3.9,200
+1307,2025-01-21,18:17,Industrial Zone,Pasta,54,4.5,200
+1308,2025-02-26,10:11,Suburbs,Sushi,44,4.1,200
+1309,2025-03-25,16:24,Industrial Zone,Salad,54,3.8,160
+1310,2025-02-04,20:43,Suburbs,Paneer Butter Masala,55,3.6,200
+1311,2025-03-18,09:41,City Center,Pasta,10,5.0,160
+1312,2025-01-15,11:11,Suburbs,Pasta,57,3.6,250
+1313,2025-01-14,22:16,Uptown,Sandwich,42,3.8,160
+1314,2025-03-29,05:04,Uptown,Fried Rice,31,5.0,120
+1315,2025-03-27,16:54,Uptown,Salad,33,4.6,250
+1316,2025-01-17,16:05,Downtown,Burger,19,5.0,350
+1317,2025-04-22,18:00,Suburbs,Burger,47,4.5,250
+1318,2025-03-17,05:43,Suburbs,Sushi,46,4.6,120
+1319,2025-03-04,09:20,Downtown,Taco,31,5.0,250
+1320,2025-04-26,03:33,City Center,Salad,19,5.0,200
+1321,2025-02-27,17:29,Suburbs,Burger,47,3.8,350
+1322,2025-04-07,16:51,Suburbs,Taco,56,4.0,200
+1323,2025-01-19,11:48,Industrial Zone,Salad,65,3.3,160
+1324,2025-03-13,09:26,Suburbs,Salad,25,5.0,200
+1325,2025-01-02,12:54,Suburbs,Biryani,68,3.5,120
+1326,2025-01-08,10:12,Suburbs,Noodles,56,3.6,350
+1327,2025-01-19,09:03,City Center,Noodles,26,4.8,200
+1328,2025-04-29,16:52,Suburbs,Burger,38,4.3,120
+1329,2025-01-25,02:10,Uptown,Fried Rice,31,4.8,200
+1330,2025-04-09,11:40,Downtown,Fried Rice,31,5.0,250
+1331,2025-02-13,23:20,Uptown,Kebab,19,4.8,200
+1332,2025-01-03,09:47,Downtown,Paneer Butter Masala,26,4.7,120
+1333,2025-02-02,16:20,Uptown,Burger,30,4.0,250
+1334,2025-02-26,04:38,Suburbs,Sushi,54,4.1,300
+1335,2025-04-01,15:30,City Center,Burger,31,4.2,120
+1336,2025-02-08,07:33,Riverside,Kebab,38,4.2,300
+1337,2025-02-16,02:22,Downtown,Biryani,25,5.0,250
+1338,2025-04-10,07:39,Downtown,Fried Rice,35,4.9,160
+1339,2025-04-07,10:45,Suburbs,Taco,44,3.8,200
+1340,2025-01-14,10:11,Downtown,Biryani,40,4.2,200
+1341,2025-04-23,04:40,Uptown,Paneer Butter Masala,40,4.6,300
+1342,2025-02-14,22:30,Suburbs,Fried Rice,55,3.6,160
+1343,2025-02-16,16:51,City Center,Sushi,10,5.0,300
+1344,2025-02-22,16:40,Downtown,Fried Rice,33,4.9,200
+1345,2025-02-10,19:10,Suburbs,Pizza,43,3.6,160
+1346,2025-04-20,11:00,City Center,Pasta,21,4.4,250
+1347,2025-03-14,22:27,Riverside,Burger,41,4.7,200
+1348,2025-02-16,05:31,Industrial Zone,Fried Rice,47,3.9,160
+1349,2025-01-21,08:24,Suburbs,Pasta,41,4.4,160
+1350,2025-03-17,09:38,Suburbs,Burger,46,3.5,350
+1351,2025-03-13,18:30,Uptown,Sushi,30,4.2,200
+1352,2025-03-31,04:42,City Center,Kebab,10,4.8,200
+1353,2025-04-09,02:21,Suburbs,Pasta,48,3.6,120
+1354,2025-02-15,14:40,Downtown,Noodles,26,5.0,200
+1355,2025-04-27,11:43,Uptown,Noodles,31,4.9,300
+1356,2025-01-21,13:38,Riverside,Taco,39,4.7,250
+1357,2025-01-19,15:06,City Center,Pizza,33,4.3,300
+1358,2025-03-02,18:52,Suburbs,Pizza,44,4.3,160
+1359,2025-03-28,14:09,Downtown,Pasta,23,4.1,200
+1360,2025-01-19,06:51,Uptown,Pizza,40,4.3,250
+1361,2025-04-15,03:21,Downtown,Noodles,30,5.0,120
+1362,2025-03-14,23:20,City Center,Biryani,17,5.0,350
+1363,2025-02-07,06:26,Uptown,Salad,40,4.7,200
+1364,2025-04-17,22:14,Suburbs,Paneer Butter Masala,46,3.6,300
+1365,2025-02-07,04:36,Suburbs,Burger,42,4.2,200
+1366,2025-04-12,17:33,Uptown,Burger,28,4.0,200
+1367,2025-02-10,18:06,City Center,Noodles,10,5.0,250
+1368,2025-04-10,23:23,Suburbs,Taco,37,4.4,250
+1369,2025-02-06,13:52,Downtown,Pasta,31,3.9,200
+1370,2025-02-04,16:46,City Center,Noodles,30,4.3,250
+1371,2025-02-03,20:27,Suburbs,Pasta,39,4.4,120
+1372,2025-02-15,06:02,Downtown,Paneer Butter Masala,17,4.8,120
+1373,2025-04-27,09:01,City Center,Paneer Butter Masala,27,4.6,250
+1374,2025-03-14,06:08,City Center,Noodles,21,5.0,200
+1375,2025-04-22,21:41,Uptown,Sandwich,57,3.1,160
+1376,2025-02-22,23:22,Riverside,Biryani,31,4.3,160
+1377,2025-04-23,05:40,Downtown,Kebab,35,4.3,200
+1378,2025-01-01,21:43,Industrial Zone,Burger,34,4.4,350
+1379,2025-03-23,01:43,Downtown,Salad,20,5.0,200
+1380,2025-01-28,08:36,Uptown,Pasta,49,4.6,200
+1381,2025-02-16,19:23,City Center,Sushi,19,5.0,250
+1382,2025-01-20,09:17,City Center,Sushi,21,4.6,350
+1383,2025-04-18,13:39,Riverside,Taco,28,4.4,160
+1384,2025-03-29,06:46,Downtown,Noodles,28,5.0,250
+1385,2025-02-22,16:13,Uptown,Kebab,40,4.6,200
+1386,2025-04-19,02:42,Downtown,Fried Rice,18,5.0,160
+1387,2025-03-04,22:26,Uptown,Taco,35,4.4,250
+1388,2025-02-12,15:05,City Center,Sandwich,31,4.4,160
+1389,2025-02-25,21:49,Industrial Zone,Biryani,50,4.3,120
+1390,2025-03-06,21:55,Riverside,Pizza,41,4.4,250
+1391,2025-03-04,18:47,Downtown,Burger,28,4.5,200
+1392,2025-04-12,18:18,Downtown,Biryani,38,5.0,250
+1393,2025-02-14,01:22,Uptown,Burger,36,4.2,250
+1394,2025-01-16,23:01,City Center,Burger,29,5.0,160
+1395,2025-02-03,04:54,Uptown,Taco,34,4.8,350
+1396,2025-04-03,20:54,Uptown,Pizza,24,5.0,120
+1397,2025-01-19,17:56,Uptown,Fried Rice,11,5.0,200
+1398,2025-03-13,10:59,Suburbs,Burger,54,4.1,300
+1399,2025-01-22,17:33,Uptown,Noodles,30,5.0,200
+1400,2025-03-19,21:53,City Center,Burger,14,5.0,200
+1401,2025-02-26,16:30,City Center,Paneer Butter Masala,27,5.0,300
+1402,2025-03-29,13:37,Uptown,Sushi,42,4.0,160
+1403,2025-01-11,10:32,Downtown,Biryani,38,4.5,200
+1404,2025-03-23,15:10,Industrial Zone,Biryani,53,4.2,350
+1405,2025-02-06,06:40,Suburbs,Paneer Butter Masala,53,3.9,300
+1406,2025-02-24,15:05,City Center,Sandwich,29,5.0,350
+1407,2025-04-18,08:42,Industrial Zone,Fried Rice,50,3.9,250
+1408,2025-01-12,21:56,City Center,Sandwich,10,5.0,300
+1409,2025-04-09,22:06,City Center,Biryani,17,5.0,250
+1410,2025-03-23,12:20,Riverside,Burger,44,3.8,200
+1411,2025-02-25,18:43,Suburbs,Burger,53,3.8,120
+1412,2025-01-03,17:31,Industrial Zone,Kebab,67,3.2,160
+1413,2025-04-10,21:15,City Center,Fried Rice,26,5.0,200
+1414,2025-02-16,00:52,Suburbs,Sandwich,49,4.1,120
+1415,2025-01-03,01:50,Downtown,Kebab,29,4.7,200
+1416,2025-04-10,23:21,Uptown,Sushi,33,5.0,160
+1417,2025-03-22,01:43,City Center,Kebab,27,5.0,120
+1418,2025-01-06,23:34,City Center,Sandwich,31,4.3,160
+1419,2025-02-26,00:11,City Center,Noodles,26,5.0,300
+1420,2025-02-20,07:36,Uptown,Salad,41,4.5,200
+1421,2025-03-27,18:02,Downtown,Biryani,32,4.7,250
+1422,2025-03-18,18:22,City Center,Kebab,22,5.0,350
+1423,2025-01-28,04:37,Downtown,Noodles,36,5.0,300
+1424,2025-01-25,23:37,Downtown,Biryani,32,4.5,250
+1425,2025-04-21,14:22,Suburbs,Noodles,57,3.5,200
+1426,2025-01-31,08:08,Suburbs,Paneer Butter Masala,41,5.0,120
+1427,2025-02-19,07:01,Uptown,Paneer Butter Masala,31,4.7,160
+1428,2025-03-27,07:25,Uptown,Paneer Butter Masala,34,4.1,200
+1429,2025-01-06,18:36,Uptown,Noodles,29,4.8,350
+1430,2025-02-19,14:22,Downtown,Sushi,32,4.3,200
+1431,2025-02-25,18:33,Uptown,Kebab,32,4.0,200
+1432,2025-02-24,14:29,Suburbs,Paneer Butter Masala,41,4.8,250
+1433,2025-02-12,04:04,Industrial Zone,Burger,49,4.2,200
+1434,2025-04-06,08:14,Downtown,Noodles,22,5.0,200
+1435,2025-03-27,01:32,Uptown,Fried Rice,39,4.6,200
+1436,2025-01-28,21:18,Suburbs,Salad,44,4.4,200
+1437,2025-02-17,13:09,Uptown,Fried Rice,43,4.2,120
+1438,2025-04-10,21:28,City Center,Taco,11,4.7,250
+1439,2025-02-04,23:02,Suburbs,Pizza,42,4.5,200
+1440,2025-04-01,18:25,Suburbs,Burger,51,4.2,160
+1441,2025-03-06,23:44,City Center,Salad,10,5.0,200
+1442,2025-04-09,09:47,Suburbs,Biryani,46,3.7,350
+1443,2025-01-26,09:11,Uptown,Pasta,24,4.9,160
+1444,2025-04-22,19:30,Suburbs,Kebab,36,5.0,160
+1445,2025-04-09,07:00,Uptown,Salad,43,4.5,200
+1446,2025-01-04,04:49,Riverside,Taco,38,4.6,200
+1447,2025-02-10,13:44,Suburbs,Kebab,42,4.3,350
+1448,2025-01-07,18:28,Downtown,Biryani,25,4.5,250
+1449,2025-02-05,12:30,Uptown,Taco,42,4.3,300
+1450,2025-04-22,23:54,Downtown,Fried Rice,36,4.4,300
+1451,2025-02-08,08:23,Suburbs,Sushi,61,4.0,120
+1452,2025-01-31,15:37,Suburbs,Noodles,49,3.4,160
+1453,2025-04-06,00:09,Uptown,Pizza,23,5.0,250
+1454,2025-01-21,14:28,City Center,Pizza,15,5.0,350
+1455,2025-03-29,20:17,Suburbs,Taco,54,3.8,250
+1456,2025-02-08,08:28,Riverside,Pizza,37,4.3,250
+1457,2025-04-27,22:40,Suburbs,Kebab,42,4.9,200
+1458,2025-03-22,16:02,Uptown,Pasta,41,4.6,200
+1459,2025-03-24,00:42,Riverside,Salad,43,4.7,300
+1460,2025-04-29,12:07,Suburbs,Biryani,50,4.6,200
+1461,2025-04-27,03:12,Downtown,Sushi,33,4.5,300
+1462,2025-04-05,07:31,Suburbs,Burger,51,4.3,250
+1463,2025-01-07,20:29,Suburbs,Biryani,37,4.7,160
+1464,2025-04-07,01:52,City Center,Sandwich,13,4.8,250
+1465,2025-04-07,08:36,Suburbs,Sandwich,43,3.6,250
+1466,2025-03-10,09:18,Downtown,Pizza,41,4.7,250
+1467,2025-01-14,03:34,Uptown,Sushi,39,4.3,350
+1468,2025-01-08,03:37,Uptown,Paneer Butter Masala,34,4.2,250
+1469,2025-03-31,07:04,Downtown,Pizza,18,4.8,160
+1470,2025-03-30,03:27,Suburbs,Salad,49,4.1,250
+1471,2025-02-08,03:38,City Center,Sushi,21,4.7,250
+1472,2025-01-19,09:55,City Center,Burger,31,5.0,250
+1473,2025-04-15,01:39,Downtown,Burger,28,4.8,200
+1474,2025-04-08,06:53,Suburbs,Kebab,36,5.0,350
+1475,2025-01-09,19:47,Industrial Zone,Paneer Butter Masala,63,3.4,160
+1476,2025-02-01,04:21,Industrial Zone,Pizza,68,3.4,160
+1477,2025-04-26,22:44,Industrial Zone,Kebab,57,3.9,200
+1478,2025-01-27,15:14,Suburbs,Pizza,63,3.8,250
+1479,2025-04-19,00:38,City Center,Taco,21,4.9,120
+1480,2025-02-12,15:43,Industrial Zone,Noodles,68,3.3,250
+1481,2025-03-16,05:37,Downtown,Taco,33,4.7,300
+1482,2025-02-28,05:18,Uptown,Biryani,47,4.3,250
+1483,2025-04-20,11:30,Suburbs,Pizza,49,4.3,200
+1484,2025-04-23,13:15,Industrial Zone,Sandwich,63,3.8,200
+1485,2025-03-02,06:02,Suburbs,Sushi,35,3.8,250
+1486,2025-02-06,22:38,City Center,Burger,33,4.6,200
+1487,2025-03-18,12:51,Suburbs,Taco,47,3.9,350
+1488,2025-03-20,19:12,Suburbs,Sushi,37,4.7,160
+1489,2025-04-22,15:24,City Center,Paneer Butter Masala,28,4.9,200
+1490,2025-03-09,01:08,City Center,Kebab,22,4.4,200
+1491,2025-01-21,01:00,Downtown,Pasta,30,4.7,160
+1492,2025-02-24,23:32,Downtown,Paneer Butter Masala,18,4.8,160
+1493,2025-04-23,20:36,Industrial Zone,Sushi,56,4.8,160
+1494,2025-04-28,04:20,Suburbs,Pizza,43,3.5,200
+1495,2025-03-27,07:36,City Center,Sandwich,34,4.3,200
+1496,2025-04-22,17:48,City Center,Salad,22,5.0,250
+1497,2025-04-04,11:01,Uptown,Pizza,48,3.9,300
+1498,2025-01-10,16:59,Suburbs,Burger,67,3.6,160
+1499,2025-04-29,12:37,Downtown,Sushi,38,5.0,200
+1500,2025-03-03,00:18,Suburbs,Salad,41,4.5,200
+1501,2025-04-25,02:20,Riverside,Burger,39,5.0,350
+1502,2025-02-08,10:39,Industrial Zone,Pizza,51,3.5,300
+1503,2025-01-07,22:17,Uptown,Sandwich,40,4.8,300
+1504,2025-01-03,20:30,Riverside,Noodles,31,4.9,120
+1505,2025-01-28,18:16,Uptown,Pizza,44,4.2,160
+1506,2025-04-18,15:46,Downtown,Taco,19,5.0,300
+1507,2025-02-14,14:58,City Center,Fried Rice,19,5.0,200
+1508,2025-02-05,22:38,City Center,Fried Rice,21,5.0,200
+1509,2025-04-28,05:34,Downtown,Noodles,29,4.5,120
+1510,2025-03-19,00:39,City Center,Pasta,36,4.4,250
+1511,2025-04-17,01:35,City Center,Noodles,24,5.0,200
+1512,2025-01-31,19:07,City Center,Salad,16,5.0,250
+1513,2025-02-27,23:11,Suburbs,Taco,57,4.0,120
+1514,2025-03-24,00:43,Suburbs,Taco,38,4.9,200
+1515,2025-02-27,06:40,Downtown,Biryani,41,4.2,300
+1516,2025-04-27,15:37,Downtown,Noodles,23,4.7,160
+1517,2025-02-09,21:00,Downtown,Kebab,37,4.7,200
+1518,2025-03-31,08:33,City Center,Biryani,26,5.0,250
+1519,2025-03-03,08:24,Downtown,Sushi,23,5.0,200
+1520,2025-04-06,02:35,Uptown,Noodles,23,5.0,250
+1521,2025-03-20,20:30,Suburbs,Taco,53,4.2,160
+1522,2025-01-08,12:48,Uptown,Sushi,38,3.9,120
+1523,2025-02-19,15:01,Uptown,Noodles,49,4.1,200
+1524,2025-03-18,03:49,City Center,Salad,25,4.3,120
+1525,2025-02-17,00:26,Industrial Zone,Noodles,74,2.8,160
+1526,2025-01-13,13:22,City Center,Noodles,19,5.0,120
+1527,2025-02-17,08:20,Downtown,Sushi,21,5.0,120
+1528,2025-04-17,22:58,Industrial Zone,Sandwich,56,4.2,200
+1529,2025-03-02,06:22,Suburbs,Burger,41,4.8,160
+1530,2025-03-24,14:14,Industrial Zone,Burger,57,3.0,160
+1531,2025-02-20,12:59,Uptown,Sushi,41,4.6,200
+1532,2025-03-16,04:47,Uptown,Burger,43,4.1,120
+1533,2025-03-16,04:36,Suburbs,Taco,56,4.2,250
+1534,2025-03-15,15:17,City Center,Taco,12,5.0,250
+1535,2025-03-27,15:42,Uptown,Burger,48,4.4,300
+1536,2025-04-28,08:51,Industrial Zone,Biryani,58,3.8,300
+1537,2025-03-07,13:24,Riverside,Burger,41,4.6,200
+1538,2025-02-09,19:33,Suburbs,Salad,49,4.0,250
+1539,2025-02-24,19:27,Suburbs,Noodles,51,3.8,300
+1540,2025-02-17,02:34,Suburbs,Salad,43,4.0,250
+1541,2025-04-05,10:30,Suburbs,Sandwich,46,4.0,120
+1542,2025-04-29,21:31,Riverside,Paneer Butter Masala,34,4.5,160
+1543,2025-02-03,12:42,Uptown,Sushi,45,3.3,350
+1544,2025-02-09,09:43,Uptown,Salad,32,4.4,250
+1545,2025-04-03,14:21,City Center,Paneer Butter Masala,15,4.7,250
+1546,2025-04-06,00:35,Downtown,Sushi,31,4.7,120
+1547,2025-03-29,23:19,City Center,Burger,26,5.0,250
+1548,2025-03-03,07:32,Uptown,Paneer Butter Masala,26,4.8,250
+1549,2025-04-22,22:46,City Center,Taco,21,5.0,250
+1550,2025-02-22,03:03,Downtown,Sushi,34,5.0,250
+1551,2025-02-09,23:42,City Center,Taco,19,5.0,160
+1552,2025-03-23,14:04,Suburbs,Kebab,57,3.7,200
+1553,2025-04-09,00:47,Uptown,Taco,30,5.0,200
+1554,2025-04-14,14:36,Industrial Zone,Sandwich,68,3.4,200
+1555,2025-01-14,05:09,Downtown,Taco,30,4.7,160
+1556,2025-03-04,01:59,City Center,Biryani,17,4.9,300
+1557,2025-01-22,10:07,Industrial Zone,Salad,38,4.7,250
+1558,2025-02-01,15:05,Downtown,Noodles,39,4.1,200
+1559,2025-03-10,05:07,Suburbs,Fried Rice,49,3.4,200
+1560,2025-01-22,06:27,City Center,Paneer Butter Masala,26,5.0,250
+1561,2025-02-23,15:31,Uptown,Pizza,28,4.5,350
+1562,2025-01-23,05:27,Downtown,Paneer Butter Masala,33,5.0,120
+1563,2025-01-28,21:35,Suburbs,Sushi,63,3.1,350
+1564,2025-04-06,08:17,Downtown,Burger,25,4.4,200
+1565,2025-04-26,02:22,Industrial Zone,Paneer Butter Masala,51,4.1,250
+1566,2025-01-30,06:56,Riverside,Fried Rice,37,4.5,120
+1567,2025-04-08,21:28,Downtown,Kebab,25,4.9,250
+1568,2025-03-13,20:13,Suburbs,Noodles,44,4.6,250
+1569,2025-02-12,14:22,Suburbs,Paneer Butter Masala,53,4.5,350
+1570,2025-01-06,05:41,City Center,Sandwich,18,5.0,120
+1571,2025-02-18,03:46,Uptown,Salad,40,4.4,160
+1572,2025-01-17,17:09,Suburbs,Sushi,54,3.3,200
+1573,2025-04-26,20:41,Industrial Zone,Pasta,62,4.0,250
+1574,2025-04-20,01:22,Downtown,Biryani,26,4.5,300
+1575,2025-02-11,03:29,Industrial Zone,Pizza,60,3.6,120
+1576,2025-01-09,06:06,City Center,Kebab,14,4.8,200
+1577,2025-02-03,21:13,City Center,Sushi,31,4.9,250
+1578,2025-01-10,20:34,Industrial Zone,Sandwich,53,4.4,300
+1579,2025-02-13,21:45,Suburbs,Taco,45,4.4,250
+1580,2025-01-01,21:09,City Center,Biryani,15,4.5,300
+1581,2025-03-27,07:25,Uptown,Pasta,35,3.9,160
+1582,2025-02-21,16:14,Uptown,Sandwich,21,5.0,200
+1583,2025-04-17,18:55,Downtown,Taco,34,4.6,300
+1584,2025-03-27,14:31,Suburbs,Biryani,59,3.0,350
+1585,2025-03-13,08:22,Downtown,Sandwich,24,4.8,200
+1586,2025-03-10,09:44,Riverside,Burger,43,5.0,120
+1587,2025-03-31,11:56,Suburbs,Sushi,58,3.6,120
+1588,2025-02-27,11:13,City Center,Pasta,22,4.8,160
+1589,2025-04-11,01:50,Suburbs,Fried Rice,33,4.9,300
+1590,2025-03-22,00:21,Uptown,Salad,26,4.9,300
+1591,2025-04-22,09:49,Industrial Zone,Biryani,50,3.5,300
+1592,2025-02-23,04:28,Uptown,Sandwich,31,4.7,200
+1593,2025-02-03,00:25,Industrial Zone,Paneer Butter Masala,45,4.1,250
+1594,2025-01-18,23:31,Suburbs,Taco,40,4.3,250
+1595,2025-04-17,12:30,Suburbs,Pizza,38,4.6,250
+1596,2025-02-17,00:43,Riverside,Pizza,52,3.8,200
+1597,2025-01-14,14:39,Downtown,Pasta,26,4.8,350
+1598,2025-01-04,07:08,Downtown,Burger,17,5.0,200
+1599,2025-02-12,02:38,Industrial Zone,Burger,56,4.0,250
+1600,2025-04-09,13:17,Suburbs,Burger,38,3.7,300
+1601,2025-01-23,07:32,City Center,Salad,20,5.0,200
+1602,2025-01-23,00:05,Downtown,Burger,32,4.0,160
+1603,2025-03-15,20:35,Downtown,Salad,29,4.8,250
+1604,2025-01-05,06:55,Suburbs,Sushi,39,4.3,200
+1605,2025-04-29,12:58,Uptown,Paneer Butter Masala,36,4.3,250
+1606,2025-04-07,01:52,Downtown,Fried Rice,33,4.2,160
+1607,2025-02-16,14:43,Uptown,Fried Rice,33,4.4,200
+1608,2025-01-25,11:57,Suburbs,Paneer Butter Masala,56,3.6,120
+1609,2025-04-09,01:55,Downtown,Paneer Butter Masala,27,4.6,300
+1610,2025-03-17,02:00,Uptown,Sushi,32,4.1,120
+1611,2025-04-09,16:52,Suburbs,Sushi,42,4.6,160
+1612,2025-02-11,01:15,Downtown,Pasta,30,4.8,160
+1613,2025-01-27,09:50,Downtown,Taco,30,4.3,160
+1614,2025-01-12,02:20,Riverside,Pizza,34,4.2,160
+1615,2025-01-08,01:29,City Center,Kebab,23,4.7,160
+1616,2025-01-23,06:39,Downtown,Taco,29,4.5,200
+1617,2025-03-08,03:47,Suburbs,Pasta,50,3.6,300
+1618,2025-01-27,22:14,City Center,Pasta,15,5.0,200
+1619,2025-04-06,13:03,City Center,Sushi,21,4.8,250
+1620,2025-01-13,13:49,Industrial Zone,Pasta,46,3.9,200
+1621,2025-03-11,18:59,Suburbs,Fried Rice,49,3.6,120
+1622,2025-01-05,15:15,Suburbs,Noodles,59,3.3,160
+1623,2025-02-03,09:48,Industrial Zone,Paneer Butter Masala,46,4.1,160
+1624,2025-01-31,06:23,Suburbs,Sandwich,44,4.4,200
+1625,2025-03-07,03:06,Uptown,Burger,48,4.5,200
+1626,2025-01-16,22:05,City Center,Noodles,16,5.0,120
+1627,2025-03-12,23:53,Uptown,Kebab,41,4.0,160
+1628,2025-01-24,18:51,City Center,Noodles,18,5.0,250
+1629,2025-04-23,03:01,Suburbs,Burger,34,5.0,160
+1630,2025-01-25,18:39,Downtown,Kebab,28,4.9,250
+1631,2025-04-28,09:13,Downtown,Sushi,32,4.3,300
+1632,2025-04-17,21:46,Suburbs,Burger,50,3.6,200
+1633,2025-03-14,09:47,City Center,Paneer Butter Masala,20,4.9,120
+1634,2025-03-01,09:37,Uptown,Kebab,35,5.0,250
+1635,2025-02-26,18:21,Downtown,Kebab,20,5.0,120
+1636,2025-01-21,10:21,City Center,Burger,24,4.8,300
+1637,2025-01-22,00:35,Industrial Zone,Sushi,70,3.4,350
+1638,2025-03-30,18:39,Suburbs,Pasta,58,4.4,160
+1639,2025-04-19,02:02,City Center,Sandwich,31,5.0,200
+1640,2025-04-05,11:49,Suburbs,Pizza,53,4.6,160
+1641,2025-02-01,23:44,Riverside,Kebab,33,4.7,200
+1642,2025-04-14,12:47,Suburbs,Noodles,37,4.2,120
+1643,2025-03-28,13:19,Riverside,Noodles,50,4.1,200
+1644,2025-03-07,13:56,Downtown,Fried Rice,26,4.0,120
+1645,2025-04-06,09:25,Uptown,Sushi,46,4.3,160
+1646,2025-04-21,02:08,Uptown,Pasta,26,5.0,120
+1647,2025-01-03,03:07,City Center,Noodles,23,4.6,160
+1648,2025-02-08,04:02,Uptown,Sushi,36,4.4,250
+1649,2025-02-26,18:29,Downtown,Sandwich,24,5.0,160
+1650,2025-03-13,14:17,City Center,Paneer Butter Masala,13,4.9,250
+1651,2025-02-25,03:30,Riverside,Biryani,49,4.8,160
+1652,2025-01-26,17:45,Riverside,Sushi,25,4.9,200
+1653,2025-04-26,12:21,Suburbs,Kebab,60,3.9,200
+1654,2025-01-11,05:58,Uptown,Fried Rice,44,4.5,160
+1655,2025-02-20,00:45,Suburbs,Fried Rice,53,4.0,250
+1656,2025-01-11,22:51,Industrial Zone,Taco,49,4.4,200
+1657,2025-02-26,08:57,Riverside,Biryani,39,4.1,120
+1658,2025-04-20,23:57,Industrial Zone,Salad,67,4.0,200
+1659,2025-02-07,22:23,Riverside,Paneer Butter Masala,34,4.7,160
+1660,2025-03-15,10:49,Downtown,Burger,16,4.8,120
+1661,2025-02-22,20:11,City Center,Pizza,34,4.9,160
+1662,2025-03-12,07:57,Downtown,Biryani,27,4.6,160
+1663,2025-04-26,21:46,Suburbs,Fried Rice,35,4.2,120
+1664,2025-02-16,20:10,Downtown,Sandwich,34,5.0,300
+1665,2025-01-30,21:41,Uptown,Kebab,34,4.8,160
+1666,2025-03-12,04:12,City Center,Paneer Butter Masala,34,4.0,300
+1667,2025-01-19,18:44,Uptown,Sandwich,39,4.2,250
+1668,2025-02-08,15:04,Riverside,Kebab,35,4.8,120
+1669,2025-01-15,12:49,Suburbs,Sandwich,46,3.7,250
+1670,2025-02-27,06:03,City Center,Paneer Butter Masala,11,5.0,160
+1671,2025-04-08,10:04,City Center,Burger,25,5.0,250
+1672,2025-02-26,18:28,Uptown,Taco,25,5.0,250
+1673,2025-01-09,15:53,City Center,Sandwich,33,4.8,200
+1674,2025-03-15,21:14,Suburbs,Taco,38,4.3,160
+1675,2025-04-02,00:28,Downtown,Sushi,38,4.3,350
+1676,2025-03-08,15:03,Downtown,Paneer Butter Masala,30,4.3,120
+1677,2025-02-14,19:19,Suburbs,Biryani,49,4.4,350
+1678,2025-03-12,00:14,Suburbs,Burger,49,3.6,250
+1679,2025-01-01,04:25,Industrial Zone,Salad,51,3.9,160
+1680,2025-03-22,23:11,Suburbs,Pasta,50,4.0,120
+1681,2025-01-13,10:57,Suburbs,Fried Rice,46,4.0,250
+1682,2025-01-09,03:51,Suburbs,Kebab,39,4.2,120
+1683,2025-03-08,15:21,Suburbs,Salad,40,3.8,160
+1684,2025-01-25,02:27,City Center,Burger,26,5.0,200
+1685,2025-03-04,09:47,City Center,Burger,33,5.0,300
+1686,2025-04-13,22:12,Suburbs,Sushi,47,4.7,250
+1687,2025-02-12,14:46,Suburbs,Salad,43,4.6,250
+1688,2025-04-02,11:38,Downtown,Kebab,32,4.7,120
+1689,2025-01-26,02:06,Uptown,Sushi,40,3.5,350
+1690,2025-01-16,08:59,Suburbs,Kebab,52,4.5,200
+1691,2025-03-26,01:04,Downtown,Biryani,28,5.0,200
+1692,2025-01-30,08:10,Downtown,Pizza,21,5.0,160
+1693,2025-02-13,18:31,Suburbs,Salad,46,3.5,120
+1694,2025-04-01,10:45,Downtown,Sandwich,41,4.4,250
+1695,2025-04-22,20:00,City Center,Sandwich,14,5.0,160
+1696,2025-02-10,02:13,Industrial Zone,Sushi,52,3.7,120
+1697,2025-01-03,22:58,City Center,Biryani,28,5.0,200
+1698,2025-04-19,17:38,Riverside,Pasta,39,3.7,120
+1699,2025-04-08,05:44,Downtown,Biryani,33,5.0,160
+1700,2025-03-14,17:45,City Center,Burger,26,4.6,200
+1701,2025-03-30,00:44,Suburbs,Paneer Butter Masala,52,3.6,250
+1702,2025-04-26,04:33,Downtown,Pasta,39,3.8,200
+1703,2025-02-09,10:20,Suburbs,Pasta,41,3.9,200
+1704,2025-03-10,04:06,Suburbs,Burger,48,4.1,120
+1705,2025-04-19,22:33,Downtown,Fried Rice,32,4.5,160
+1706,2025-04-09,08:04,City Center,Pasta,38,4.4,160
+1707,2025-04-30,01:12,Suburbs,Burger,51,4.0,250
+1708,2025-03-05,19:34,Downtown,Paneer Butter Masala,35,4.8,250
+1709,2025-02-19,13:07,Downtown,Pizza,45,3.8,250
+1710,2025-03-08,11:37,City Center,Noodles,32,4.9,160
+1711,2025-02-28,15:55,Downtown,Salad,33,4.8,160
+1712,2025-02-04,03:02,City Center,Biryani,21,5.0,160
+1713,2025-03-30,19:27,Uptown,Salad,33,5.0,200
+1714,2025-02-14,16:12,Riverside,Paneer Butter Masala,35,4.6,250
+1715,2025-03-28,02:13,Suburbs,Fried Rice,49,3.9,160
+1716,2025-04-25,14:53,Downtown,Biryani,23,4.9,250
+1717,2025-04-13,20:45,Industrial Zone,Biryani,53,4.0,300
+1718,2025-01-09,11:08,Suburbs,Salad,58,4.3,250
+1719,2025-04-19,10:15,Riverside,Pizza,49,4.0,200
+1720,2025-02-10,19:06,Riverside,Sandwich,30,5.0,200
+1721,2025-02-28,06:22,Uptown,Sandwich,34,4.8,200
+1722,2025-04-22,21:16,Industrial Zone,Pizza,48,3.9,250
+1723,2025-04-28,11:57,Downtown,Sushi,37,4.3,160
+1724,2025-03-20,06:26,Suburbs,Fried Rice,47,4.1,120
+1725,2025-03-20,20:59,Uptown,Burger,34,4.1,120
+1726,2025-03-05,12:44,Uptown,Salad,31,3.8,200
+1727,2025-03-30,18:37,Uptown,Sandwich,45,4.0,300
+1728,2025-02-19,10:33,Suburbs,Noodles,34,4.4,250
+1729,2025-03-26,14:21,Suburbs,Taco,44,4.4,120
+1730,2025-02-20,19:48,Downtown,Sandwich,35,5.0,160
+1731,2025-02-03,02:36,City Center,Pizza,24,4.9,200
+1732,2025-03-29,19:15,Uptown,Burger,37,4.4,250
+1733,2025-04-16,18:48,Suburbs,Kebab,47,3.9,300
+1734,2025-03-18,01:52,Uptown,Taco,37,4.5,250
+1735,2025-02-23,08:18,City Center,Burger,24,4.9,200
+1736,2025-04-16,21:59,Downtown,Paneer Butter Masala,31,4.6,300
+1737,2025-04-17,15:16,Uptown,Fried Rice,41,4.1,160
+1738,2025-03-29,23:54,City Center,Pizza,11,5.0,200
+1739,2025-02-26,15:50,Downtown,Sushi,32,5.0,300
+1740,2025-01-30,01:51,Suburbs,Paneer Butter Masala,39,4.0,160
+1741,2025-04-20,21:41,Suburbs,Taco,49,4.5,120
+1742,2025-02-20,14:56,Downtown,Sandwich,28,4.3,200
+1743,2025-01-26,14:07,City Center,Pasta,16,4.8,160
+1744,2025-02-15,16:44,Downtown,Taco,43,4.5,160
+1745,2025-03-22,08:04,Riverside,Sushi,46,4.6,160
+1746,2025-04-27,18:01,City Center,Burger,17,4.9,350
+1747,2025-03-18,06:30,Downtown,Noodles,26,4.8,160
+1748,2025-03-05,20:42,Industrial Zone,Burger,51,4.1,350
+1749,2025-04-29,22:37,Uptown,Biryani,26,5.0,120
+1750,2025-02-10,11:20,Industrial Zone,Biryani,59,4.0,350
+1751,2025-04-15,17:04,Suburbs,Pasta,36,4.9,120
+1752,2025-04-08,11:09,Riverside,Kebab,37,4.3,160
+1753,2025-02-11,00:55,Suburbs,Noodles,40,4.5,200
+1754,2025-02-27,02:09,Downtown,Burger,27,5.0,250
+1755,2025-01-22,07:26,Suburbs,Noodles,49,3.8,160
+1756,2025-02-07,00:40,City Center,Salad,23,4.4,160
+1757,2025-02-26,19:13,Downtown,Kebab,27,4.5,350
+1758,2025-04-27,13:37,Industrial Zone,Salad,47,4.4,200
+1759,2025-01-29,02:31,City Center,Pizza,18,4.9,350
+1760,2025-03-23,01:12,Riverside,Pasta,47,4.2,120
+1761,2025-03-20,02:34,Uptown,Sandwich,51,3.9,160
+1762,2025-02-18,05:37,Riverside,Biryani,45,4.1,200
+1763,2025-02-02,09:47,Riverside,Biryani,49,4.0,200
+1764,2025-02-21,14:27,Industrial Zone,Taco,59,3.0,120
+1765,2025-02-23,19:12,City Center,Paneer Butter Masala,20,4.8,200
+1766,2025-04-13,14:19,Suburbs,Pasta,52,3.7,200
+1767,2025-03-31,22:37,Downtown,Paneer Butter Masala,29,4.6,120
+1768,2025-03-09,07:38,Suburbs,Kebab,55,3.8,200
+1769,2025-01-13,14:53,Uptown,Paneer Butter Masala,13,5.0,120
+1770,2025-04-16,01:26,Downtown,Taco,21,4.9,250
+1771,2025-01-20,09:17,Suburbs,Kebab,54,4.0,200
+1772,2025-03-24,11:13,Industrial Zone,Sushi,44,4.2,120
+1773,2025-02-21,02:02,Suburbs,Sandwich,43,3.4,300
+1774,2025-01-06,01:23,Riverside,Noodles,38,4.2,250
+1775,2025-01-15,03:11,Riverside,Sandwich,42,4.9,250
+1776,2025-04-03,08:48,Uptown,Salad,41,3.6,300
+1777,2025-03-29,14:52,Uptown,Taco,38,4.5,200
+1778,2025-04-20,09:05,City Center,Paneer Butter Masala,23,4.8,300
+1779,2025-01-01,12:59,City Center,Paneer Butter Masala,18,4.7,250
+1780,2025-01-04,14:09,Suburbs,Burger,50,3.8,160
+1781,2025-02-20,21:30,Suburbs,Kebab,73,2.8,160
+1782,2025-02-22,12:19,City Center,Pasta,28,4.5,200
+1783,2025-01-14,12:31,Uptown,Sandwich,33,4.7,120
+1784,2025-01-20,03:35,Downtown,Fried Rice,39,4.1,120
+1785,2025-02-13,01:25,Downtown,Taco,25,4.9,160
+1786,2025-04-30,11:51,Downtown,Sushi,19,5.0,200
+1787,2025-02-28,17:21,City Center,Fried Rice,31,4.6,120
+1788,2025-03-15,01:49,Riverside,Paneer Butter Masala,40,4.1,120
+1789,2025-04-08,00:56,City Center,Taco,31,4.6,160
+1790,2025-02-02,03:48,City Center,Biryani,18,5.0,250
+1791,2025-03-29,09:43,City Center,Kebab,17,4.6,350
+1792,2025-03-07,20:09,Suburbs,Pizza,60,3.9,160
+1793,2025-01-19,03:29,Uptown,Biryani,30,4.4,160
+1794,2025-01-12,13:11,Uptown,Fried Rice,42,4.3,250
+1795,2025-01-30,20:05,Downtown,Biryani,31,5.0,200
+1796,2025-03-17,14:57,City Center,Kebab,31,4.7,250
+1797,2025-04-11,04:41,Riverside,Kebab,41,3.9,250
+1798,2025-02-01,13:02,Riverside,Sandwich,44,3.9,160
+1799,2025-04-20,20:01,Riverside,Salad,41,4.4,250
+1800,2025-01-15,11:49,Uptown,Noodles,38,4.4,350
+1801,2025-03-26,08:15,Downtown,Pizza,27,4.6,250
+1802,2025-03-09,10:15,Suburbs,Sandwich,35,4.2,120
+1803,2025-01-09,08:43,Uptown,Pasta,45,4.0,120
+1804,2025-04-20,20:49,Suburbs,Paneer Butter Masala,58,3.7,120
+1805,2025-02-07,13:55,Suburbs,Taco,56,4.1,350
+1806,2025-03-15,06:16,Downtown,Sandwich,18,4.9,160
+1807,2025-04-28,00:03,Industrial Zone,Salad,46,3.5,160
+1808,2025-04-11,16:02,Suburbs,Sandwich,42,3.9,250
+1809,2025-01-04,21:18,Uptown,Kebab,34,3.9,160
+1810,2025-03-31,06:07,Industrial Zone,Salad,62,3.7,160
+1811,2025-02-18,04:53,Suburbs,Pasta,42,4.8,200
+1812,2025-01-02,07:51,City Center,Salad,23,4.2,300
+1813,2025-02-18,06:19,Downtown,Fried Rice,33,4.7,200
+1814,2025-03-05,07:57,Downtown,Pasta,36,4.8,300
+1815,2025-04-24,08:22,Uptown,Kebab,18,5.0,300
+1816,2025-01-31,21:09,Suburbs,Taco,48,4.2,160
+1817,2025-04-24,00:36,Riverside,Burger,40,3.9,250
+1818,2025-01-19,06:04,Downtown,Fried Rice,26,4.5,350
+1819,2025-03-10,00:54,Industrial Zone,Paneer Butter Masala,51,3.9,200
+1820,2025-01-10,23:01,Downtown,Biryani,21,5.0,350
+1821,2025-03-19,01:24,Suburbs,Pizza,47,3.7,250
+1822,2025-02-07,19:54,City Center,Pasta,14,5.0,250
+1823,2025-03-03,03:40,Suburbs,Pasta,28,4.6,300
+1824,2025-01-01,18:14,Downtown,Sandwich,37,4.5,160
+1825,2025-01-21,18:00,Downtown,Pizza,23,5.0,160
+1826,2025-04-19,16:37,City Center,Pasta,17,5.0,160
+1827,2025-02-24,23:11,Industrial Zone,Biryani,48,3.6,250
+1828,2025-03-07,04:34,Industrial Zone,Taco,70,3.8,350
+1829,2025-03-14,17:20,City Center,Burger,36,4.3,250
+1830,2025-02-08,23:16,Industrial Zone,Taco,35,4.8,160
+1831,2025-04-12,03:23,Riverside,Fried Rice,35,4.4,160
+1832,2025-02-11,18:00,Suburbs,Burger,58,3.5,160
+1833,2025-03-22,10:40,Downtown,Kebab,31,3.9,250
+1834,2025-04-19,18:19,Suburbs,Sandwich,48,3.5,160
+1835,2025-02-28,18:39,Suburbs,Kebab,57,3.8,120
+1836,2025-04-02,08:49,Suburbs,Pizza,56,3.9,200
+1837,2025-02-03,15:31,City Center,Sushi,26,4.3,250
+1838,2025-03-13,21:18,Suburbs,Burger,41,3.9,300
+1839,2025-03-25,15:59,Uptown,Kebab,33,4.4,160
+1840,2025-02-17,06:43,Downtown,Taco,28,4.6,200
+1841,2025-02-26,22:54,Uptown,Sandwich,36,5.0,250
+1842,2025-03-20,16:29,Suburbs,Pizza,54,3.5,250
+1843,2025-04-29,01:58,City Center,Burger,34,4.7,160
+1844,2025-02-13,18:21,Riverside,Sandwich,28,4.7,120
+1845,2025-03-15,08:28,City Center,Pizza,28,5.0,120
+1846,2025-04-13,09:59,Downtown,Sushi,36,4.8,120
+1847,2025-03-18,12:02,City Center,Sushi,16,5.0,120
+1848,2025-02-23,13:22,Downtown,Kebab,23,4.9,250
+1849,2025-01-13,11:06,Suburbs,Pasta,44,4.1,250
+1850,2025-03-18,02:59,Downtown,Kebab,38,4.7,160
+1851,2025-02-24,13:54,Downtown,Paneer Butter Masala,31,4.3,200
+1852,2025-03-15,05:52,Downtown,Sushi,16,5.0,200
+1853,2025-01-05,12:09,Suburbs,Taco,49,3.6,250
+1854,2025-03-08,09:02,Downtown,Taco,33,4.5,120
+1855,2025-01-20,07:20,City Center,Fried Rice,10,5.0,200
+1856,2025-03-11,18:34,Suburbs,Sushi,52,4.2,120
+1857,2025-04-23,00:48,Suburbs,Sushi,43,4.5,300
+1858,2025-04-28,06:12,Riverside,Biryani,43,3.6,120
+1859,2025-02-17,22:03,Suburbs,Pizza,49,3.7,200
+1860,2025-01-02,05:49,Suburbs,Noodles,46,4.4,120
+1861,2025-01-20,20:12,City Center,Paneer Butter Masala,11,5.0,200
+1862,2025-02-16,09:24,City Center,Sandwich,23,5.0,300
+1863,2025-01-26,09:19,City Center,Fried Rice,20,4.6,200
+1864,2025-04-30,01:03,Suburbs,Noodles,54,4.0,350
+1865,2025-02-15,01:05,City Center,Noodles,28,4.9,200
+1866,2025-02-04,11:10,Downtown,Pizza,28,5.0,120
+1867,2025-02-20,03:29,City Center,Paneer Butter Masala,21,4.7,200
+1868,2025-03-02,23:58,Suburbs,Kebab,53,3.8,160
+1869,2025-04-22,11:28,Industrial Zone,Sandwich,65,3.1,250
+1870,2025-04-12,04:14,Downtown,Salad,40,3.9,120
+1871,2025-01-16,04:18,Riverside,Salad,39,4.5,300
+1872,2025-01-27,18:33,Downtown,Noodles,24,4.2,250
+1873,2025-04-12,08:52,Downtown,Sushi,34,4.8,120
+1874,2025-02-27,22:05,Uptown,Fried Rice,56,4.1,250
+1875,2025-01-10,08:21,City Center,Pasta,18,4.6,350
+1876,2025-02-10,18:36,City Center,Kebab,20,4.9,350
+1877,2025-03-14,21:12,Suburbs,Salad,47,4.3,160
+1878,2025-04-02,20:43,Suburbs,Sandwich,50,4.2,160
+1879,2025-02-27,13:53,Suburbs,Sandwich,42,4.3,200
+1880,2025-01-25,19:08,Riverside,Paneer Butter Masala,50,4.2,250
+1881,2025-03-28,17:05,City Center,Sandwich,27,4.8,160
+1882,2025-03-06,20:32,Uptown,Sandwich,36,4.3,160
+1883,2025-02-15,13:42,City Center,Sushi,18,5.0,200
+1884,2025-01-24,08:30,Industrial Zone,Salad,62,3.6,120
+1885,2025-03-22,04:02,Downtown,Fried Rice,38,4.2,200
+1886,2025-03-09,22:02,Industrial Zone,Paneer Butter Masala,53,4.3,160
+1887,2025-02-18,02:40,City Center,Burger,21,5.0,350
+1888,2025-01-28,22:36,Downtown,Salad,36,3.8,200
+1889,2025-03-24,22:28,City Center,Sushi,35,4.4,300
+1890,2025-04-10,01:07,Industrial Zone,Sandwich,44,4.0,160
+1891,2025-02-13,00:38,City Center,Paneer Butter Masala,29,4.7,200
+1892,2025-03-14,07:58,Industrial Zone,Sandwich,70,3.2,160
+1893,2025-02-27,08:14,Riverside,Burger,41,4.2,350
+1894,2025-01-16,23:31,Suburbs,Taco,40,4.4,200
+1895,2025-02-12,18:12,Riverside,Fried Rice,36,5.0,300
+1896,2025-03-03,11:36,City Center,Burger,14,5.0,250
+1897,2025-01-29,05:34,Downtown,Burger,22,4.9,300
+1898,2025-03-16,21:33,Industrial Zone,Burger,47,4.2,120
+1899,2025-03-23,15:53,Downtown,Paneer Butter Masala,28,4.5,250
+1900,2025-02-21,08:39,Uptown,Kebab,31,4.6,250
+1901,2025-03-08,09:01,Downtown,Biryani,24,4.6,120
+1902,2025-01-02,01:01,Uptown,Pasta,26,4.7,350
+1903,2025-02-24,07:50,Downtown,Sushi,35,4.5,200
+1904,2025-04-20,00:57,City Center,Paneer Butter Masala,15,5.0,200
+1905,2025-04-11,04:45,City Center,Sushi,10,5.0,120
+1906,2025-02-26,02:05,Riverside,Sushi,43,4.7,300
+1907,2025-04-23,07:29,Downtown,Burger,21,4.9,120
+1908,2025-02-15,09:15,Riverside,Noodles,23,4.7,160
+1909,2025-01-30,21:27,Riverside,Fried Rice,44,3.9,250
+1910,2025-03-16,11:58,City Center,Biryani,12,5.0,200
+1911,2025-02-11,06:52,Uptown,Fried Rice,26,4.7,200
+1912,2025-04-16,12:11,City Center,Pizza,10,5.0,300
+1913,2025-02-02,13:10,City Center,Burger,26,4.4,200
+1914,2025-02-08,15:28,Uptown,Pizza,32,4.4,300
+1915,2025-02-19,11:17,City Center,Burger,20,5.0,160
+1916,2025-04-29,07:25,Downtown,Sushi,28,5.0,200
+1917,2025-01-12,18:42,Suburbs,Biryani,45,3.8,120
+1918,2025-01-13,12:04,Uptown,Sandwich,33,4.5,200
+1919,2025-01-25,13:00,Industrial Zone,Paneer Butter Masala,59,2.8,120
+1920,2025-04-30,13:57,Downtown,Pizza,25,5.0,160
+1921,2025-03-17,02:12,Industrial Zone,Fried Rice,62,3.9,250
+1922,2025-03-04,00:28,Riverside,Fried Rice,30,4.4,350
+1923,2025-04-09,23:49,Suburbs,Taco,51,4.1,250
+1924,2025-01-15,13:47,Downtown,Fried Rice,29,4.8,160
+1925,2025-03-28,13:53,Suburbs,Biryani,50,4.0,250
+1926,2025-01-25,22:07,City Center,Biryani,28,4.8,250
+1927,2025-01-21,12:40,City Center,Noodles,21,5.0,250
+1928,2025-04-10,17:20,Industrial Zone,Salad,45,3.9,300
+1929,2025-03-07,21:11,Uptown,Taco,32,4.9,350
+1930,2025-04-09,22:50,City Center,Salad,23,4.9,200
+1931,2025-01-11,22:46,Downtown,Salad,35,4.5,250
+1932,2025-01-21,18:01,City Center,Sandwich,21,3.9,120
+1933,2025-04-24,23:29,Suburbs,Paneer Butter Masala,38,4.4,250
+1934,2025-02-20,12:52,Riverside,Kebab,33,4.6,250
+1935,2025-04-04,04:20,Suburbs,Taco,54,3.6,300
+1936,2025-02-22,07:47,Uptown,Salad,41,4.4,200
+1937,2025-03-25,08:27,Riverside,Pasta,48,4.0,300
+1938,2025-02-15,04:15,City Center,Salad,21,4.7,120
+1939,2025-03-28,23:27,Suburbs,Kebab,57,3.6,160
+1940,2025-03-04,22:28,Downtown,Fried Rice,35,4.7,200
+1941,2025-01-04,18:33,City Center,Taco,12,5.0,250
+1942,2025-01-23,12:36,City Center,Pizza,10,5.0,200
+1943,2025-04-03,13:07,Suburbs,Sandwich,21,4.7,200
+1944,2025-04-20,13:20,Riverside,Burger,45,4.2,250
+1945,2025-01-19,12:10,Industrial Zone,Salad,38,4.3,120
+1946,2025-03-15,05:43,Industrial Zone,Noodles,50,4.2,200
+1947,2025-04-23,09:51,Suburbs,Biryani,65,4.1,200
+1948,2025-04-23,00:20,Industrial Zone,Pasta,48,3.9,200
+1949,2025-01-27,06:43,Suburbs,Fried Rice,59,3.6,160
+1950,2025-01-01,18:44,Downtown,Burger,21,5.0,300
+1951,2025-02-23,13:33,Riverside,Salad,35,4.2,160
+1952,2025-01-14,03:51,Downtown,Paneer Butter Masala,29,4.8,350
+1953,2025-03-23,17:40,Suburbs,Kebab,43,4.2,250
+1954,2025-03-27,15:25,City Center,Biryani,30,4.5,300
+1955,2025-04-13,01:39,Suburbs,Biryani,44,3.9,200
+1956,2025-03-20,09:00,Uptown,Paneer Butter Masala,43,3.7,250
+1957,2025-03-27,13:37,City Center,Noodles,20,5.0,200
+1958,2025-01-08,23:56,City Center,Burger,22,4.5,200
+1959,2025-04-09,15:04,Industrial Zone,Kebab,49,4.1,120
+1960,2025-01-28,01:14,City Center,Sandwich,21,5.0,350
+1961,2025-04-06,13:37,Suburbs,Sandwich,47,3.5,200
+1962,2025-04-25,01:40,Suburbs,Burger,49,3.9,120
+1963,2025-02-12,18:38,Uptown,Sushi,21,5.0,250
+1964,2025-01-29,10:46,City Center,Kebab,16,5.0,160
+1965,2025-03-29,03:48,City Center,Sushi,15,5.0,160
+1966,2025-02-13,14:03,Downtown,Kebab,30,5.0,160
+1967,2025-04-26,10:04,Industrial Zone,Noodles,46,3.5,120
+1968,2025-04-16,01:57,City Center,Salad,19,4.9,200
+1969,2025-03-04,11:26,City Center,Sandwich,27,5.0,160
+1970,2025-03-03,07:55,City Center,Sandwich,17,5.0,200
+1971,2025-01-28,20:20,Suburbs,Paneer Butter Masala,39,3.7,200
+1972,2025-01-23,07:34,City Center,Paneer Butter Masala,22,5.0,200
+1973,2025-02-10,13:35,City Center,Fried Rice,18,5.0,200
+1974,2025-04-29,05:34,Downtown,Salad,27,4.4,120
+1975,2025-01-28,03:32,Suburbs,Pizza,47,4.5,200
+1976,2025-04-11,01:44,Uptown,Burger,41,4.2,350
+1977,2025-01-02,11:52,Suburbs,Pizza,52,4.4,250
+1978,2025-01-06,20:59,Uptown,Biryani,30,4.7,200
+1979,2025-02-09,11:48,City Center,Salad,21,5.0,120
+1980,2025-02-04,20:22,Suburbs,Sushi,42,4.2,250
+1981,2025-02-15,21:41,Suburbs,Salad,48,4.0,160
+1982,2025-01-08,13:41,Uptown,Kebab,39,3.6,300
+1983,2025-01-17,19:44,Uptown,Pasta,28,5.0,160
+1984,2025-04-23,20:28,Suburbs,Sandwich,49,3.8,250
+1985,2025-01-13,01:04,City Center,Salad,14,4.4,120
+1986,2025-02-18,03:36,Suburbs,Sushi,43,3.7,120
+1987,2025-02-25,23:03,Uptown,Sushi,21,4.9,160
+1988,2025-03-18,20:03,Suburbs,Noodles,51,4.1,300
+1989,2025-04-03,14:02,Suburbs,Paneer Butter Masala,43,4.2,200
+1990,2025-04-16,09:33,Industrial Zone,Salad,46,3.9,300
+1991,2025-02-13,10:56,Uptown,Burger,21,5.0,160
+1992,2025-03-20,21:39,Industrial Zone,Sandwich,59,3.6,350
+1993,2025-04-01,11:04,City Center,Sandwich,26,4.8,120
+1994,2025-02-23,23:32,City Center,Noodles,39,4.1,200
+1995,2025-04-19,19:02,Suburbs,Salad,60,3.5,250
+1996,2025-02-11,20:27,Downtown,Noodles,24,4.2,300
+1997,2025-04-23,10:34,Suburbs,Burger,45,4.4,160
+1998,2025-02-22,14:20,Industrial Zone,Paneer Butter Masala,50,3.8,160
+1999,2025-03-20,09:44,Downtown,Kebab,35,4.8,250
+2000,2025-01-06,10:33,Riverside,Pasta,30,4.6,350
+2001,2025-01-08,01:35,Uptown,Pasta,37,4.5,300
+2002,2025-03-17,10:03,Suburbs,Pasta,40,4.4,120
+2003,2025-03-21,17:49,Suburbs,Salad,55,4.6,350
+2004,2025-04-14,02:40,City Center,Sushi,17,5.0,120
+2005,2025-04-28,05:17,Uptown,Salad,39,3.9,200
+2006,2025-02-07,20:35,Downtown,Kebab,35,4.6,350
+2007,2025-04-09,14:11,Suburbs,Kebab,37,4.2,350
+2008,2025-03-04,04:26,Suburbs,Noodles,64,3.8,250
+2009,2025-01-17,14:31,Uptown,Sandwich,42,4.8,200
+2010,2025-03-05,01:22,Industrial Zone,Salad,54,3.3,300
+2011,2025-02-18,06:35,City Center,Taco,10,5.0,350
+2012,2025-02-06,08:55,Uptown,Taco,41,4.1,160
+2013,2025-04-07,16:06,Uptown,Noodles,36,4.4,160
+2014,2025-04-02,07:20,Downtown,Biryani,27,4.8,250
+2015,2025-01-12,21:53,Suburbs,Burger,49,3.5,250
+2016,2025-03-09,00:28,Suburbs,Taco,56,3.7,200
+2017,2025-03-16,16:23,Downtown,Paneer Butter Masala,29,4.6,250
+2018,2025-01-29,14:34,Uptown,Biryani,38,4.4,200
+2019,2025-03-02,13:17,Uptown,Fried Rice,44,4.6,160
+2020,2025-01-10,01:31,Suburbs,Pizza,68,3.6,120
+2021,2025-03-23,11:57,Downtown,Pizza,22,4.7,200
+2022,2025-01-05,17:09,Suburbs,Sushi,37,3.8,200
+2023,2025-03-25,02:40,City Center,Pasta,23,4.9,300
+2024,2025-04-30,22:43,Downtown,Salad,37,4.5,350
+2025,2025-03-20,09:57,City Center,Burger,10,5.0,250
+2026,2025-01-05,12:09,Downtown,Fried Rice,15,5.0,200
+2027,2025-03-04,23:12,Suburbs,Kebab,50,3.9,200
+2028,2025-02-18,22:44,Suburbs,Pasta,48,3.5,200
+2029,2025-03-15,06:02,Riverside,Pasta,38,4.5,300
+2030,2025-02-27,04:08,Downtown,Sushi,32,5.0,250
+2031,2025-01-25,19:08,Uptown,Salad,31,4.8,200
+2032,2025-04-28,12:18,Uptown,Kebab,34,4.3,250
+2033,2025-03-12,21:55,City Center,Pizza,21,4.7,250
+2034,2025-04-15,11:39,Suburbs,Biryani,60,4.0,120
+2035,2025-03-16,10:27,Suburbs,Sushi,54,4.0,120
+2036,2025-01-18,09:53,Downtown,Salad,45,3.6,200
+2037,2025-03-12,10:05,City Center,Noodles,10,5.0,300
+2038,2025-03-26,19:31,Suburbs,Sandwich,41,4.7,250
+2039,2025-03-23,21:49,Downtown,Salad,25,5.0,120
+2040,2025-04-05,05:10,Riverside,Salad,48,4.1,120
+2041,2025-02-07,05:20,Downtown,Biryani,30,4.5,200
+2042,2025-02-23,21:58,Downtown,Noodles,34,4.3,300
+2043,2025-03-17,07:10,Downtown,Paneer Butter Masala,36,4.9,200
+2044,2025-04-16,19:13,Downtown,Salad,24,5.0,160
+2045,2025-02-03,01:49,Riverside,Fried Rice,32,4.3,160
+2046,2025-02-14,15:04,Downtown,Sushi,26,4.7,120
+2047,2025-01-06,12:02,Suburbs,Taco,67,3.1,300
+2048,2025-04-13,20:34,Suburbs,Pizza,59,3.8,120
+2049,2025-02-02,13:17,Uptown,Kebab,28,4.6,200
+2050,2025-03-30,23:45,Riverside,Salad,41,4.0,300
+2051,2025-01-10,13:52,Riverside,Fried Rice,27,4.5,200
+2052,2025-02-10,20:38,City Center,Taco,16,5.0,200
+2053,2025-03-01,09:41,City Center,Burger,19,5.0,120
+2054,2025-01-28,07:25,City Center,Kebab,10,5.0,250
+2055,2025-01-29,10:38,Industrial Zone,Paneer Butter Masala,53,3.5,200
+2056,2025-01-15,14:59,Downtown,Pasta,33,4.7,200
+2057,2025-03-02,21:29,Downtown,Pizza,32,4.4,160
+2058,2025-01-28,12:14,Industrial Zone,Noodles,69,3.8,200
+2059,2025-03-02,02:02,Suburbs,Pizza,44,4.8,160
+2060,2025-02-28,11:48,City Center,Pizza,30,4.9,200
+2061,2025-01-01,19:15,Uptown,Paneer Butter Masala,39,4.6,200
+2062,2025-03-15,13:21,Industrial Zone,Sushi,59,3.5,160
+2063,2025-04-16,15:11,Suburbs,Sandwich,54,3.7,200
+2064,2025-02-13,08:39,Industrial Zone,Sandwich,51,3.6,250
+2065,2025-04-27,04:58,Industrial Zone,Sandwich,67,3.7,250
+2066,2025-01-30,20:24,Downtown,Paneer Butter Masala,30,4.0,200
+2067,2025-03-09,10:01,Uptown,Taco,36,4.5,120
+2068,2025-03-04,07:56,Suburbs,Fried Rice,49,4.3,120
+2069,2025-01-22,22:48,Industrial Zone,Paneer Butter Masala,49,3.8,250
+2070,2025-03-30,02:23,City Center,Biryani,34,4.4,160
+2071,2025-04-08,07:35,Downtown,Burger,29,4.2,250
+2072,2025-02-06,01:44,City Center,Paneer Butter Masala,18,4.4,350
+2073,2025-03-16,04:29,Downtown,Pizza,30,4.3,200
+2074,2025-03-08,21:48,Industrial Zone,Burger,46,4.1,120
+2075,2025-02-27,19:11,Uptown,Fried Rice,30,4.5,120
+2076,2025-04-05,00:02,Downtown,Sushi,35,4.3,300
+2077,2025-03-03,15:16,City Center,Noodles,23,5.0,200
+2078,2025-02-21,10:47,Suburbs,Kebab,37,5.0,350
+2079,2025-04-22,03:32,Riverside,Kebab,36,4.5,200
+2080,2025-03-17,01:16,Suburbs,Paneer Butter Masala,42,4.2,200
+2081,2025-01-19,01:27,Industrial Zone,Paneer Butter Masala,39,4.8,250
+2082,2025-03-18,02:21,Suburbs,Pasta,46,4.0,300
+2083,2025-03-03,10:52,Suburbs,Burger,50,3.9,120
+2084,2025-01-12,09:55,Downtown,Noodles,39,4.7,350
+2085,2025-02-20,21:09,Downtown,Noodles,43,4.0,350
+2086,2025-02-14,13:49,Uptown,Pasta,37,4.2,250
+2087,2025-04-28,15:39,Uptown,Fried Rice,28,4.6,250
+2088,2025-01-22,17:23,Suburbs,Fried Rice,50,4.1,160
+2089,2025-02-24,01:00,Uptown,Sushi,29,4.4,120
+2090,2025-01-14,21:55,Suburbs,Fried Rice,62,3.5,300
+2091,2025-03-06,12:10,Suburbs,Noodles,52,4.2,200
+2092,2025-04-03,04:30,Uptown,Sandwich,38,4.2,160
+2093,2025-03-14,02:01,City Center,Paneer Butter Masala,22,4.4,300
+2094,2025-01-09,00:12,City Center,Biryani,20,5.0,250
+2095,2025-01-18,20:14,Riverside,Salad,34,4.5,250
+2096,2025-03-09,06:56,City Center,Biryani,12,5.0,200
+2097,2025-04-15,23:08,Uptown,Kebab,40,3.8,200
+2098,2025-03-14,02:05,Industrial Zone,Fried Rice,63,3.8,250
+2099,2025-03-22,04:40,Uptown,Sandwich,42,4.3,200
+2100,2025-04-28,07:13,Riverside,Burger,43,4.1,350
+2101,2025-01-16,20:30,Uptown,Kebab,51,3.6,200
+2102,2025-01-15,01:11,Uptown,Noodles,36,4.7,120
+2103,2025-01-23,09:39,Industrial Zone,Sandwich,44,4.2,200
+2104,2025-04-06,12:16,Suburbs,Pizza,40,3.5,160
+2105,2025-01-19,11:03,Suburbs,Noodles,35,4.8,120
+2106,2025-03-01,09:44,Industrial Zone,Kebab,50,4.0,160
+2107,2025-04-11,16:28,City Center,Sushi,20,4.3,250
+2108,2025-01-10,04:12,Uptown,Sandwich,34,4.8,160
+2109,2025-02-21,01:40,Industrial Zone,Pasta,49,4.2,250
+2110,2025-02-09,07:21,City Center,Pizza,20,4.9,160
+2111,2025-04-17,07:45,Downtown,Paneer Butter Masala,40,5.0,250
+2112,2025-03-27,20:57,Industrial Zone,Fried Rice,60,4.1,200
+2113,2025-04-05,02:59,City Center,Fried Rice,29,5.0,160
+2114,2025-04-19,16:20,Suburbs,Pasta,38,4.7,160
+2115,2025-04-08,03:11,Suburbs,Biryani,25,5.0,160
+2116,2025-04-11,07:47,Suburbs,Paneer Butter Masala,47,4.5,200
+2117,2025-04-06,22:12,Riverside,Sushi,33,4.9,350
+2118,2025-02-12,18:19,Downtown,Sandwich,26,4.9,200
+2119,2025-01-28,21:01,Suburbs,Kebab,34,4.2,350
+2120,2025-04-19,02:02,Suburbs,Paneer Butter Masala,27,4.1,160
+2121,2025-03-30,07:12,Downtown,Salad,24,5.0,200
+2122,2025-03-02,21:03,Riverside,Taco,33,4.3,200
+2123,2025-02-07,18:57,Suburbs,Paneer Butter Masala,46,4.3,200
+2124,2025-04-05,20:22,Suburbs,Pasta,46,4.6,160
+2125,2025-02-17,18:52,Uptown,Sushi,33,4.6,120
+2126,2025-01-17,04:03,City Center,Fried Rice,21,5.0,200
+2127,2025-03-31,22:45,Downtown,Fried Rice,47,4.6,160
+2128,2025-02-12,03:27,City Center,Taco,22,4.7,160
+2129,2025-03-01,14:58,Suburbs,Paneer Butter Masala,60,4.0,300
+2130,2025-04-04,01:30,Uptown,Paneer Butter Masala,31,4.3,200
+2131,2025-04-17,05:05,Industrial Zone,Noodles,59,3.0,120
+2132,2025-04-21,12:09,Suburbs,Fried Rice,41,4.1,250
+2133,2025-03-18,09:27,Suburbs,Sandwich,44,3.8,200
+2134,2025-02-16,05:24,City Center,Burger,23,4.7,200
+2135,2025-01-13,04:16,Industrial Zone,Pizza,49,4.1,120
+2136,2025-02-02,05:56,Downtown,Fried Rice,15,5.0,350
+2137,2025-03-06,04:27,Suburbs,Sushi,47,3.8,160
+2138,2025-04-16,00:48,Suburbs,Noodles,59,3.2,120
+2139,2025-03-01,23:09,Downtown,Pizza,25,4.9,160
+2140,2025-02-12,00:56,Uptown,Pizza,20,5.0,200
+2141,2025-04-12,13:11,Industrial Zone,Sushi,47,4.2,160
+2142,2025-03-14,20:27,Uptown,Fried Rice,25,4.7,300
+2143,2025-03-27,01:13,Suburbs,Noodles,49,3.7,200
+2144,2025-04-19,20:04,City Center,Sandwich,28,4.3,200
+2145,2025-04-22,21:55,Riverside,Taco,62,2.8,160
+2146,2025-04-15,23:49,Suburbs,Biryani,64,3.8,120
+2147,2025-03-21,05:35,Industrial Zone,Fried Rice,58,4.0,200
+2148,2025-04-10,22:25,Uptown,Sushi,37,4.4,200
+2149,2025-03-21,15:11,Suburbs,Paneer Butter Masala,41,4.4,250
+2150,2025-02-26,05:36,City Center,Biryani,11,5.0,250
+2151,2025-03-24,09:25,City Center,Burger,24,5.0,250
+2152,2025-01-31,18:23,City Center,Taco,21,5.0,300
+2153,2025-02-16,10:18,Riverside,Pizza,42,4.5,160
+2154,2025-02-19,14:08,Suburbs,Taco,51,2.8,200
+2155,2025-02-28,19:47,Uptown,Salad,38,4.0,200
+2156,2025-02-24,09:16,Downtown,Sandwich,38,4.0,300
+2157,2025-03-08,04:59,City Center,Salad,11,5.0,250
+2158,2025-04-26,17:54,Suburbs,Pizza,50,4.2,160
+2159,2025-03-05,08:20,Uptown,Noodles,30,4.4,160
+2160,2025-03-02,16:28,Suburbs,Pasta,60,3.6,350
+2161,2025-02-17,06:26,Riverside,Fried Rice,46,3.7,120
+2162,2025-03-26,21:45,Uptown,Biryani,35,5.0,120
+2163,2025-04-29,07:30,Uptown,Sushi,34,3.9,200
+2164,2025-02-26,14:50,Downtown,Pizza,38,4.3,250
+2165,2025-04-12,13:16,Downtown,Fried Rice,43,4.5,300
+2166,2025-03-29,01:13,Uptown,Biryani,32,4.7,250
+2167,2025-01-13,12:16,Riverside,Salad,40,4.5,300
+2168,2025-01-24,11:42,Downtown,Taco,38,4.5,120
+2169,2025-01-07,18:40,Riverside,Kebab,39,4.6,200
+2170,2025-03-10,15:28,Downtown,Sushi,35,4.5,200
+2171,2025-02-23,08:31,Suburbs,Pizza,43,4.0,200
+2172,2025-04-30,23:26,Suburbs,Burger,43,4.5,160
+2173,2025-04-16,14:00,City Center,Biryani,29,5.0,350
+2174,2025-04-24,14:05,Suburbs,Burger,57,4.5,250
+2175,2025-03-12,10:38,Downtown,Fried Rice,30,4.1,300
+2176,2025-03-26,02:46,City Center,Salad,10,4.8,160
+2177,2025-01-02,04:34,Suburbs,Paneer Butter Masala,35,4.4,350
+2178,2025-03-25,06:26,City Center,Burger,35,4.2,200
+2179,2025-04-05,07:00,Uptown,Pizza,23,5.0,200
+2180,2025-04-06,18:53,Suburbs,Taco,48,4.7,300
+2181,2025-03-29,02:45,Suburbs,Burger,53,3.1,120
+2182,2025-01-10,03:11,Uptown,Pasta,49,4.3,350
+2183,2025-02-21,01:36,Suburbs,Sandwich,55,4.2,250
+2184,2025-02-13,17:11,Downtown,Noodles,21,5.0,350
+2185,2025-01-05,07:22,Riverside,Pizza,32,4.8,200
+2186,2025-02-02,10:22,Downtown,Fried Rice,33,4.8,300
+2187,2025-02-10,12:26,Downtown,Fried Rice,29,5.0,120
+2188,2025-01-29,02:23,City Center,Sandwich,21,5.0,300
+2189,2025-01-05,04:27,City Center,Biryani,32,4.2,200
+2190,2025-01-09,08:08,Uptown,Taco,31,4.7,200
+2191,2025-02-15,01:06,Riverside,Biryani,39,4.3,250
+2192,2025-01-23,19:21,Uptown,Fried Rice,22,4.8,160
+2193,2025-03-22,14:45,Downtown,Fried Rice,38,4.6,120
+2194,2025-03-27,19:54,Riverside,Noodles,35,4.7,120
+2195,2025-04-05,19:08,City Center,Taco,27,4.9,160
+2196,2025-01-30,21:25,Downtown,Sandwich,36,4.6,160
+2197,2025-03-18,21:51,Suburbs,Salad,62,4.6,200
+2198,2025-01-31,22:56,Industrial Zone,Pizza,73,3.4,200
+2199,2025-04-03,09:01,Suburbs,Noodles,51,3.6,250
+2200,2025-01-29,05:29,Suburbs,Biryani,49,4.4,120
+2201,2025-04-17,10:26,Riverside,Pasta,47,3.7,120
+2202,2025-03-19,13:01,Suburbs,Taco,48,3.9,250
+2203,2025-03-24,10:06,Riverside,Sandwich,34,3.9,160
+2204,2025-03-15,10:23,City Center,Taco,24,4.9,200
+2205,2025-01-19,21:20,City Center,Sushi,27,4.8,120
+2206,2025-02-24,09:46,Suburbs,Biryani,61,4.5,120
+2207,2025-03-13,19:20,Riverside,Sushi,45,5.0,250
+2208,2025-03-13,00:23,Suburbs,Sandwich,50,3.9,350
+2209,2025-02-19,13:12,City Center,Burger,32,4.5,300
+2210,2025-02-07,02:49,Suburbs,Sushi,48,4.2,200
+2211,2025-03-21,08:46,City Center,Taco,22,5.0,250
+2212,2025-04-25,05:02,Downtown,Sushi,21,5.0,160
+2213,2025-02-04,07:46,Suburbs,Biryani,53,3.9,250
+2214,2025-04-10,04:40,Suburbs,Salad,41,3.7,300
+2215,2025-01-13,21:16,Suburbs,Noodles,36,4.6,200
+2216,2025-01-03,22:11,Downtown,Kebab,23,4.6,120
+2217,2025-01-24,16:04,Industrial Zone,Kebab,55,3.3,300
+2218,2025-01-26,23:20,Uptown,Biryani,34,4.2,160
+2219,2025-04-11,18:02,Downtown,Pizza,25,4.9,250
+2220,2025-01-18,12:17,Uptown,Paneer Butter Masala,45,4.2,350
+2221,2025-01-11,05:16,Uptown,Pasta,25,4.7,300
+2222,2025-03-04,19:58,Uptown,Sandwich,16,4.9,160
+2223,2025-01-13,14:57,Suburbs,Biryani,37,4.7,300
+2224,2025-03-24,20:58,City Center,Paneer Butter Masala,10,5.0,120
+2225,2025-04-17,08:22,City Center,Paneer Butter Masala,17,4.7,200
+2226,2025-01-07,10:25,Riverside,Noodles,33,5.0,250
+2227,2025-03-20,18:53,City Center,Pasta,17,4.6,200
+2228,2025-01-26,23:38,City Center,Salad,17,5.0,200
+2229,2025-04-21,01:40,Uptown,Pizza,47,4.1,200
+2230,2025-04-28,09:06,Riverside,Sushi,26,4.8,300
+2231,2025-04-16,10:08,Downtown,Taco,28,5.0,120
+2232,2025-04-03,09:59,Downtown,Taco,28,3.9,300
+2233,2025-02-07,02:18,Uptown,Pizza,43,4.8,250
+2234,2025-01-26,07:08,City Center,Pasta,20,4.7,350
+2235,2025-04-28,15:15,Downtown,Pizza,35,4.3,300
+2236,2025-04-21,07:47,Riverside,Sandwich,39,4.2,120
+2237,2025-03-18,00:28,Industrial Zone,Salad,66,3.0,350
+2238,2025-02-18,15:12,Downtown,Kebab,35,4.9,160
+2239,2025-01-19,15:02,City Center,Salad,26,5.0,350
+2240,2025-04-05,13:58,City Center,Paneer Butter Masala,25,5.0,160
+2241,2025-02-08,13:55,Riverside,Kebab,39,4.2,300
+2242,2025-04-01,12:13,Suburbs,Biryani,48,4.4,160
+2243,2025-03-14,04:56,Suburbs,Sushi,43,4.0,250
+2244,2025-01-08,09:03,Uptown,Paneer Butter Masala,43,4.1,160
+2245,2025-01-08,13:16,City Center,Sushi,23,5.0,200
+2246,2025-03-07,08:01,Suburbs,Biryani,55,3.8,120
+2247,2025-01-30,03:40,Industrial Zone,Salad,39,4.7,250
+2248,2025-04-19,08:33,Suburbs,Noodles,49,3.9,300
+2249,2025-04-10,11:14,Uptown,Taco,43,4.0,160
+2250,2025-04-18,17:24,Downtown,Taco,33,4.7,200
+2251,2025-02-21,02:41,Riverside,Salad,27,5.0,250
+2252,2025-03-30,15:58,Riverside,Biryani,45,4.0,160
+2253,2025-01-12,21:26,Industrial Zone,Paneer Butter Masala,47,4.1,250
+2254,2025-02-04,14:50,Uptown,Biryani,43,4.5,200
+2255,2025-03-11,19:19,Downtown,Fried Rice,36,4.3,120
+2256,2025-01-04,02:54,City Center,Sandwich,27,4.6,160
+2257,2025-03-28,22:57,City Center,Pizza,29,5.0,300
+2258,2025-03-27,11:37,Suburbs,Paneer Butter Masala,46,3.3,160
+2259,2025-01-17,21:28,Suburbs,Fried Rice,56,4.2,350
+2260,2025-04-05,22:29,City Center,Pasta,16,4.7,160
+2261,2025-04-03,21:25,City Center,Salad,19,4.6,200
+2262,2025-04-17,16:25,Industrial Zone,Fried Rice,44,4.4,200
+2263,2025-03-07,14:17,Suburbs,Paneer Butter Masala,40,4.9,160
+2264,2025-02-08,16:59,Riverside,Sushi,25,4.9,250
+2265,2025-01-11,17:42,Suburbs,Fried Rice,42,4.2,160
+2266,2025-03-02,22:10,Uptown,Kebab,38,4.4,200
+2267,2025-03-27,02:12,Downtown,Fried Rice,23,5.0,300
+2268,2025-04-16,05:06,City Center,Pizza,16,5.0,160
+2269,2025-02-28,13:50,Downtown,Noodles,40,4.4,120
+2270,2025-02-17,23:19,Suburbs,Biryani,41,4.8,200
+2271,2025-01-16,18:02,Industrial Zone,Burger,69,3.3,350
+2272,2025-04-04,00:53,City Center,Biryani,34,5.0,160
+2273,2025-01-19,13:42,Suburbs,Fried Rice,40,4.1,250
+2274,2025-03-26,07:51,City Center,Taco,16,4.7,350
+2275,2025-04-30,08:48,Industrial Zone,Paneer Butter Masala,58,3.5,120
+2276,2025-03-31,12:32,Downtown,Salad,20,5.0,200
+2277,2025-01-11,07:59,City Center,Biryani,33,4.4,200
+2278,2025-01-01,05:18,Uptown,Taco,33,4.4,250
+2279,2025-02-06,06:52,Suburbs,Pizza,41,4.2,250
+2280,2025-04-21,04:27,Suburbs,Paneer Butter Masala,44,4.3,160
+2281,2025-01-15,12:18,Suburbs,Noodles,49,3.7,200
+2282,2025-03-20,14:15,Uptown,Fried Rice,30,4.6,200
+2283,2025-02-22,00:58,Industrial Zone,Pasta,64,3.1,250
+2284,2025-03-03,09:25,Suburbs,Biryani,51,3.5,350
+2285,2025-02-21,23:55,Industrial Zone,Burger,49,3.8,350
+2286,2025-02-17,04:32,Industrial Zone,Fried Rice,46,3.9,200
+2287,2025-02-28,10:51,City Center,Kebab,29,4.1,250
+2288,2025-04-11,22:07,Riverside,Pasta,33,4.5,120
+2289,2025-03-15,18:36,Uptown,Paneer Butter Masala,14,5.0,200
+2290,2025-04-07,15:29,Downtown,Fried Rice,34,4.7,120
+2291,2025-03-02,12:41,Suburbs,Kebab,52,3.9,250
+2292,2025-04-02,18:12,Uptown,Kebab,38,4.8,250
+2293,2025-01-02,20:01,Riverside,Taco,55,2.8,160
+2294,2025-01-05,16:11,Suburbs,Sushi,43,3.9,200
+2295,2025-03-08,05:42,Uptown,Burger,43,4.4,350
+2296,2025-03-28,05:10,City Center,Paneer Butter Masala,21,5.0,120
+2297,2025-01-24,01:11,Uptown,Sandwich,35,4.9,250
+2298,2025-03-11,09:40,Riverside,Paneer Butter Masala,38,4.9,350
+2299,2025-03-16,08:48,Uptown,Fried Rice,26,4.9,120
+2300,2025-03-21,04:06,City Center,Pizza,27,5.0,120
+2301,2025-03-12,06:57,Suburbs,Noodles,47,4.5,250
+2302,2025-03-11,15:14,Downtown,Sandwich,47,3.3,350
+2303,2025-01-24,23:43,Downtown,Sushi,41,4.6,250
+2304,2025-02-10,05:47,Riverside,Taco,23,4.5,250
+2305,2025-04-09,21:05,Downtown,Paneer Butter Masala,30,4.0,160
+2306,2025-04-25,08:49,Downtown,Salad,37,4.6,160
+2307,2025-04-02,17:25,Industrial Zone,Fried Rice,59,3.7,250
+2308,2025-01-24,17:22,Suburbs,Biryani,53,4.2,200
+2309,2025-04-03,15:19,Riverside,Sandwich,46,4.1,200
+2310,2025-03-31,00:13,Uptown,Pasta,34,4.9,120
+2311,2025-04-18,23:28,Downtown,Kebab,24,4.1,120
+2312,2025-02-21,21:15,Downtown,Noodles,25,5.0,200
+2313,2025-01-14,10:07,Industrial Zone,Sushi,51,3.7,120
+2314,2025-01-05,09:48,Downtown,Pizza,10,5.0,160
+2315,2025-04-10,10:39,Suburbs,Pasta,35,4.3,160
+2316,2025-04-15,05:47,Uptown,Kebab,40,5.0,300
+2317,2025-01-14,07:28,Suburbs,Taco,50,4.3,250
+2318,2025-01-13,07:19,City Center,Fried Rice,25,4.7,160
+2319,2025-04-03,03:34,Suburbs,Salad,54,3.6,350
+2320,2025-04-04,05:08,Uptown,Noodles,39,4.4,120
+2321,2025-02-13,17:21,City Center,Pasta,22,4.9,250
+2322,2025-03-31,21:41,Suburbs,Sandwich,45,3.8,200
+2323,2025-01-09,00:23,Industrial Zone,Noodles,52,4.0,200
+2324,2025-03-19,06:17,City Center,Pasta,22,5.0,350
+2325,2025-01-27,04:16,Industrial Zone,Pasta,46,4.1,120
+2326,2025-01-03,05:06,Downtown,Sushi,31,4.8,250
+2327,2025-01-06,15:24,City Center,Kebab,20,5.0,160
+2328,2025-02-19,10:50,Suburbs,Paneer Butter Masala,43,3.3,160
+2329,2025-01-15,05:24,City Center,Kebab,12,5.0,200
+2330,2025-01-26,17:11,Uptown,Pasta,48,3.6,350
+2331,2025-01-15,15:44,Uptown,Sandwich,20,5.0,120
+2332,2025-03-09,09:55,Suburbs,Pizza,61,3.9,300
+2333,2025-04-17,20:55,Downtown,Sushi,34,4.7,300
+2334,2025-04-03,19:26,Industrial Zone,Noodles,46,4.8,200
+2335,2025-04-18,03:53,Suburbs,Noodles,54,3.4,200
+2336,2025-03-14,03:00,Suburbs,Pasta,71,2.9,350
+2337,2025-03-10,10:44,Uptown,Fried Rice,35,4.7,160
+2338,2025-01-02,04:01,City Center,Noodles,31,4.2,160
+2339,2025-01-28,09:53,Suburbs,Fried Rice,45,4.3,250
+2340,2025-04-15,00:14,Suburbs,Biryani,51,3.7,250
+2341,2025-02-14,13:32,Uptown,Sandwich,34,4.3,200
+2342,2025-04-21,23:58,Suburbs,Paneer Butter Masala,47,4.5,250
+2343,2025-04-15,11:35,Suburbs,Pasta,36,4.1,200
+2344,2025-01-02,05:13,Industrial Zone,Salad,72,3.3,120
+2345,2025-03-01,18:50,Suburbs,Biryani,35,4.7,300
+2346,2025-04-13,16:07,Suburbs,Paneer Butter Masala,35,4.3,300
+2347,2025-03-08,14:10,Uptown,Noodles,45,4.3,200
+2348,2025-04-11,02:11,Downtown,Fried Rice,14,5.0,350
+2349,2025-01-01,09:31,Uptown,Sandwich,32,4.1,160
+2350,2025-03-19,20:49,Downtown,Pasta,18,5.0,160
+2351,2025-04-19,11:45,Uptown,Sushi,35,4.5,120
+2352,2025-01-26,21:29,Uptown,Taco,29,4.6,250
+2353,2025-01-28,02:26,City Center,Pasta,19,5.0,250
+2354,2025-03-24,21:23,Suburbs,Taco,42,4.1,200
+2355,2025-02-09,05:52,Downtown,Noodles,25,4.8,350
+2356,2025-03-17,12:18,Uptown,Fried Rice,31,5.0,160
+2357,2025-03-27,01:47,Uptown,Noodles,39,4.7,160
+2358,2025-04-11,06:03,Downtown,Paneer Butter Masala,34,4.8,300
+2359,2025-04-13,00:43,Suburbs,Sandwich,57,4.1,250
+2360,2025-01-30,20:27,Riverside,Biryani,29,4.5,200
+2361,2025-03-01,15:06,City Center,Salad,22,5.0,350
+2362,2025-03-14,18:14,Uptown,Burger,49,4.6,200
+2363,2025-01-15,18:58,City Center,Fried Rice,12,5.0,160
+2364,2025-03-19,04:43,Industrial Zone,Paneer Butter Masala,50,3.5,250
+2365,2025-03-27,22:07,Suburbs,Sandwich,43,4.5,160
+2366,2025-04-17,11:01,City Center,Sandwich,19,4.7,160
+2367,2025-03-26,07:58,Downtown,Sushi,30,4.5,250
+2368,2025-01-16,14:17,City Center,Salad,16,5.0,300
+2369,2025-04-26,08:57,City Center,Biryani,19,5.0,120
+2370,2025-04-05,05:08,City Center,Paneer Butter Masala,25,4.6,200
+2371,2025-04-22,10:31,City Center,Burger,21,4.6,250
+2372,2025-04-14,23:07,City Center,Sushi,29,4.9,200
+2373,2025-01-05,17:37,City Center,Taco,30,4.6,160
+2374,2025-02-02,16:52,Suburbs,Taco,33,4.9,120
+2375,2025-03-27,01:09,City Center,Salad,16,5.0,200
+2376,2025-02-01,00:44,Uptown,Salad,29,4.3,200
+2377,2025-01-27,19:49,Uptown,Taco,27,4.4,250
+2378,2025-04-27,19:52,Suburbs,Burger,46,4.1,120
+2379,2025-04-10,23:45,City Center,Paneer Butter Masala,15,5.0,120
+2380,2025-02-06,22:45,Uptown,Pizza,34,5.0,120
+2381,2025-04-29,15:32,City Center,Kebab,21,4.6,160
+2382,2025-01-26,12:23,Suburbs,Kebab,60,3.0,250
+2383,2025-03-28,08:30,City Center,Burger,12,4.7,160
+2384,2025-04-23,06:01,Industrial Zone,Pizza,62,3.4,250
+2385,2025-04-12,06:29,Suburbs,Pasta,45,4.0,300
+2386,2025-04-05,09:27,Uptown,Taco,36,5.0,120
+2387,2025-02-02,00:20,Industrial Zone,Fried Rice,51,3.6,120
+2388,2025-02-19,06:10,Uptown,Salad,25,4.7,120
+2389,2025-01-06,12:25,City Center,Pizza,32,4.6,200
+2390,2025-01-19,10:00,City Center,Sandwich,22,5.0,250
+2391,2025-03-28,10:53,City Center,Taco,15,5.0,200
+2392,2025-04-13,20:49,City Center,Sushi,34,5.0,120
+2393,2025-03-02,08:39,Downtown,Burger,27,4.5,300
+2394,2025-02-14,20:02,Suburbs,Kebab,34,4.7,200
+2395,2025-03-28,21:43,Suburbs,Sushi,37,4.0,250
+2396,2025-01-05,07:27,Suburbs,Taco,43,4.4,250
+2397,2025-04-17,04:09,Industrial Zone,Fried Rice,62,4.2,250
+2398,2025-02-07,02:29,City Center,Pizza,29,5.0,200
+2399,2025-04-03,08:51,City Center,Kebab,31,4.3,250
+2400,2025-01-28,02:52,Suburbs,Fried Rice,46,4.7,250
+2401,2025-01-12,14:51,Suburbs,Biryani,35,4.7,160
+2402,2025-01-04,14:14,Suburbs,Kebab,56,3.1,120
+2403,2025-04-24,07:39,Suburbs,Fried Rice,49,4.4,200
+2404,2025-01-20,16:08,Uptown,Taco,52,3.7,350
+2405,2025-04-20,11:38,Suburbs,Biryani,37,4.7,300
+2406,2025-03-28,18:11,Downtown,Paneer Butter Masala,30,5.0,300
+2407,2025-03-03,21:26,City Center,Taco,32,4.3,200
+2408,2025-01-09,22:20,Uptown,Burger,29,4.9,120
+2409,2025-01-08,13:09,Uptown,Kebab,34,5.0,200
+2410,2025-04-02,05:55,Industrial Zone,Salad,56,4.3,120
+2411,2025-03-19,19:51,Suburbs,Pizza,52,3.9,250
+2412,2025-02-15,09:58,Suburbs,Sandwich,52,4.2,250
+2413,2025-04-14,08:06,Riverside,Sushi,35,4.5,120
+2414,2025-02-03,03:28,Suburbs,Sandwich,50,3.7,300
+2415,2025-02-03,21:31,Suburbs,Pizza,43,3.8,200
+2416,2025-04-24,20:50,Suburbs,Paneer Butter Masala,54,4.4,300
+2417,2025-03-01,22:55,City Center,Salad,16,5.0,200
+2418,2025-01-24,05:59,Uptown,Fried Rice,42,4.2,300
+2419,2025-01-22,07:31,Suburbs,Sushi,42,4.6,250
+2420,2025-03-11,08:33,Industrial Zone,Pizza,52,2.9,160
+2421,2025-02-19,18:36,Riverside,Biryani,40,4.2,200
+2422,2025-02-13,06:42,Suburbs,Taco,64,3.4,300
+2423,2025-03-06,19:49,Industrial Zone,Paneer Butter Masala,68,3.7,350
+2424,2025-03-22,17:20,Uptown,Kebab,22,5.0,250
+2425,2025-04-07,19:37,Uptown,Noodles,24,5.0,160
+2426,2025-03-10,06:09,City Center,Sushi,10,5.0,200
+2427,2025-01-02,13:53,Suburbs,Paneer Butter Masala,39,4.4,200
+2428,2025-02-14,09:18,Suburbs,Pizza,50,3.5,120
+2429,2025-03-19,04:34,Downtown,Pizza,27,4.9,160
+2430,2025-02-22,17:27,City Center,Noodles,32,5.0,200
+2431,2025-01-15,05:06,Industrial Zone,Biryani,39,3.9,120
+2432,2025-03-22,15:51,Suburbs,Salad,53,4.5,350
+2433,2025-03-12,13:23,Suburbs,Biryani,38,4.3,250
+2434,2025-03-27,13:06,Downtown,Sushi,28,4.5,120
+2435,2025-04-22,16:37,Uptown,Biryani,42,4.0,250
+2436,2025-04-16,05:54,Downtown,Salad,28,5.0,200
+2437,2025-01-11,21:19,Downtown,Fried Rice,23,5.0,120
+2438,2025-03-29,10:18,City Center,Pasta,21,4.6,250
+2439,2025-04-22,14:41,Suburbs,Biryani,38,4.4,160
+2440,2025-01-31,15:55,City Center,Sandwich,16,4.8,120
+2441,2025-01-23,07:58,Riverside,Biryani,34,5.0,350
+2442,2025-04-14,06:11,Uptown,Noodles,44,4.7,300
+2443,2025-03-24,08:42,Suburbs,Sandwich,44,3.9,160
+2444,2025-03-10,06:30,Suburbs,Taco,48,4.1,160
+2445,2025-02-05,22:52,Uptown,Sandwich,32,4.7,300
+2446,2025-02-05,06:52,Suburbs,Kebab,65,3.3,250
+2447,2025-01-13,19:57,Uptown,Pizza,40,4.4,350
+2448,2025-03-11,01:06,Industrial Zone,Pasta,48,3.6,120
+2449,2025-03-03,01:35,Suburbs,Burger,42,4.4,200
+2450,2025-02-06,04:53,Suburbs,Pizza,54,3.1,120
+2451,2025-02-25,22:40,Industrial Zone,Noodles,60,3.2,200
+2452,2025-01-05,20:42,City Center,Sushi,19,5.0,350
+2453,2025-03-20,05:02,Suburbs,Noodles,38,4.4,200
+2454,2025-04-03,19:00,Suburbs,Sushi,63,3.4,200
+2455,2025-03-30,19:20,Suburbs,Paneer Butter Masala,52,3.4,300
+2456,2025-02-26,20:04,Downtown,Biryani,27,4.5,300
+2457,2025-01-01,19:39,Suburbs,Fried Rice,45,4.3,300
+2458,2025-02-18,15:22,City Center,Fried Rice,11,5.0,160
+2459,2025-03-24,07:13,Uptown,Sandwich,39,4.8,250
+2460,2025-02-09,00:41,City Center,Kebab,21,4.9,250
+2461,2025-04-20,20:33,City Center,Pizza,28,5.0,120
+2462,2025-01-07,22:39,Downtown,Paneer Butter Masala,25,4.8,200
+2463,2025-04-05,11:36,Suburbs,Sushi,55,3.6,200
+2464,2025-01-04,18:31,Uptown,Biryani,26,5.0,200
+2465,2025-03-22,15:26,City Center,Sushi,19,4.8,120
+2466,2025-03-28,20:53,City Center,Sushi,31,4.9,120
+2467,2025-01-29,04:28,Suburbs,Sushi,52,3.5,200
+2468,2025-01-13,06:53,City Center,Kebab,28,4.6,200
+2469,2025-02-03,06:28,Riverside,Taco,50,3.6,350
+2470,2025-04-22,05:41,Suburbs,Kebab,43,3.8,200
+2471,2025-02-16,02:39,Suburbs,Sandwich,51,3.8,300
+2472,2025-03-27,19:33,Uptown,Salad,32,4.8,200
+2473,2025-01-21,12:10,Suburbs,Burger,47,4.7,300
+2474,2025-01-09,00:29,Industrial Zone,Pasta,61,3.5,160
+2475,2025-04-11,15:55,Industrial Zone,Sandwich,50,3.9,120
+2476,2025-01-24,07:55,Suburbs,Biryani,66,3.5,160
+2477,2025-04-21,09:40,City Center,Kebab,17,5.0,200
+2478,2025-01-02,10:18,Industrial Zone,Sandwich,48,4.1,350
+2479,2025-04-20,00:11,Uptown,Sushi,36,4.3,120
+2480,2025-02-12,18:20,City Center,Burger,29,5.0,160
+2481,2025-01-10,17:32,Suburbs,Pizza,42,4.0,200
+2482,2025-02-16,23:02,Riverside,Sushi,39,4.1,300
+2483,2025-01-28,00:01,Industrial Zone,Fried Rice,51,3.8,160
+2484,2025-02-02,06:10,Suburbs,Fried Rice,48,3.9,160
+2485,2025-04-06,06:14,Suburbs,Burger,47,3.9,200
+2486,2025-03-31,14:03,Industrial Zone,Pizza,66,3.9,300
+2487,2025-02-11,18:37,Uptown,Burger,45,4.3,120
+2488,2025-01-31,21:31,Uptown,Noodles,45,3.6,300
+2489,2025-02-09,20:16,Riverside,Burger,45,3.8,200
+2490,2025-04-16,02:25,City Center,Paneer Butter Masala,10,5.0,120
+2491,2025-03-18,00:26,Uptown,Sushi,41,4.7,200
+2492,2025-01-06,23:11,Suburbs,Sushi,42,3.8,200
+2493,2025-03-03,15:05,Downtown,Kebab,39,4.6,300
+2494,2025-02-20,09:23,Downtown,Paneer Butter Masala,29,5.0,200
+2495,2025-04-29,17:30,Industrial Zone,Pizza,46,4.5,160
+2496,2025-01-24,09:10,Uptown,Biryani,47,3.9,200
+2497,2025-02-04,13:06,Suburbs,Sushi,38,4.8,350
+2498,2025-03-15,07:32,Industrial Zone,Paneer Butter Masala,51,3.9,200
+2499,2025-01-17,04:55,Downtown,Kebab,19,5.0,200
+2500,2025-02-04,23:12,Industrial Zone,Sandwich,63,4.6,350
+2501,2025-02-17,01:56,Industrial Zone,Paneer Butter Masala,53,4.0,200
+2502,2025-02-05,20:56,Suburbs,Pizza,53,3.6,250
+2503,2025-03-24,07:33,Suburbs,Noodles,45,3.8,200
+2504,2025-02-16,10:19,City Center,Taco,10,5.0,250
+2505,2025-01-04,15:09,Riverside,Biryani,25,4.7,160
+2506,2025-01-03,23:28,Riverside,Pizza,42,4.0,160
+2507,2025-03-19,12:04,Downtown,Biryani,36,4.2,200
+2508,2025-04-14,08:14,Suburbs,Sandwich,64,3.6,350
+2509,2025-01-14,18:29,Industrial Zone,Kebab,38,4.2,200
+2510,2025-01-18,10:48,Suburbs,Salad,47,3.7,120
+2511,2025-02-20,09:07,City Center,Fried Rice,29,5.0,200
+2512,2025-02-19,12:52,Downtown,Sandwich,25,4.6,120
+2513,2025-01-12,18:18,Suburbs,Kebab,55,3.7,200
+2514,2025-03-21,03:34,Uptown,Fried Rice,44,3.7,120
+2515,2025-03-09,20:27,Riverside,Fried Rice,43,4.6,160
+2516,2025-03-19,08:30,Suburbs,Fried Rice,46,4.3,120
+2517,2025-04-09,10:33,Suburbs,Pasta,52,4.0,120
+2518,2025-01-09,19:02,Industrial Zone,Burger,63,3.4,120
+2519,2025-02-22,15:15,Downtown,Salad,24,5.0,160
+2520,2025-04-30,19:30,Uptown,Burger,37,4.4,200
+2521,2025-04-10,20:32,Industrial Zone,Fried Rice,57,3.8,200
+2522,2025-01-20,18:48,City Center,Noodles,22,4.9,200
+2523,2025-02-01,21:28,Uptown,Sushi,29,4.6,160
+2524,2025-03-14,03:41,Industrial Zone,Burger,60,4.3,250
+2525,2025-04-29,10:46,Suburbs,Pasta,46,4.2,120
+2526,2025-04-16,02:44,Suburbs,Kebab,48,3.9,160
+2527,2025-03-20,10:07,Suburbs,Sandwich,39,4.6,200
+2528,2025-04-26,19:55,Downtown,Pizza,22,5.0,300
+2529,2025-03-06,08:36,Industrial Zone,Sandwich,50,4.4,120
+2530,2025-03-21,00:50,Suburbs,Pasta,52,4.3,250
+2531,2025-04-27,18:24,City Center,Taco,22,5.0,250
+2532,2025-03-27,11:05,City Center,Taco,21,5.0,160
+2533,2025-04-29,16:05,Uptown,Fried Rice,42,4.3,300
+2534,2025-04-13,08:08,Suburbs,Sandwich,43,3.9,200
+2535,2025-03-24,15:33,Downtown,Burger,29,4.1,200
+2536,2025-03-16,05:43,Suburbs,Pizza,49,4.5,350
+2537,2025-02-17,11:30,Suburbs,Paneer Butter Masala,41,4.1,200
+2538,2025-02-17,18:04,Downtown,Salad,34,4.8,250
+2539,2025-01-16,18:20,Suburbs,Fried Rice,51,3.8,250
+2540,2025-01-09,19:58,Uptown,Kebab,42,4.3,200
+2541,2025-02-26,05:09,Suburbs,Pasta,47,4.1,120
+2542,2025-03-13,16:18,Uptown,Paneer Butter Masala,22,4.8,300
+2543,2025-02-09,14:24,Suburbs,Paneer Butter Masala,51,3.5,250
+2544,2025-01-01,15:26,Downtown,Pizza,28,4.6,120
+2545,2025-03-28,07:42,Suburbs,Fried Rice,54,4.0,250
+2546,2025-03-22,21:43,Suburbs,Salad,46,3.8,120
+2547,2025-02-03,06:25,Suburbs,Paneer Butter Masala,30,4.8,250
+2548,2025-04-30,12:03,Downtown,Paneer Butter Masala,36,4.9,160
+2549,2025-04-19,05:37,Suburbs,Sushi,58,3.5,200
+2550,2025-03-07,05:16,Downtown,Burger,19,4.9,200
+2551,2025-04-27,16:21,Industrial Zone,Taco,56,3.4,250
+2552,2025-02-23,15:34,Industrial Zone,Sushi,39,4.6,160
+2553,2025-03-05,11:25,City Center,Biryani,19,4.3,300
+2554,2025-01-17,00:13,Riverside,Burger,27,4.6,250
+2555,2025-04-06,09:07,City Center,Noodles,30,4.6,120
+2556,2025-03-22,18:26,Suburbs,Fried Rice,50,4.2,350
+2557,2025-02-28,15:29,Uptown,Noodles,47,3.4,200
+2558,2025-04-20,06:33,City Center,Salad,23,5.0,120
+2559,2025-01-16,06:00,Downtown,Kebab,40,4.7,120
+2560,2025-04-23,15:22,Riverside,Pizza,48,3.8,300
+2561,2025-02-07,03:08,Industrial Zone,Pizza,57,3.2,250
+2562,2025-02-28,05:01,Downtown,Biryani,30,4.6,300
+2563,2025-03-18,07:47,Suburbs,Taco,53,3.0,200
+2564,2025-04-19,10:37,Suburbs,Burger,48,4.4,250
+2565,2025-02-24,22:09,Downtown,Sushi,32,4.8,300
+2566,2025-04-29,02:26,Industrial Zone,Paneer Butter Masala,43,4.6,350
+2567,2025-02-24,12:22,Downtown,Noodles,17,5.0,350
+2568,2025-03-21,06:48,Downtown,Salad,25,4.8,250
+2569,2025-03-19,18:24,Uptown,Biryani,38,4.1,160
+2570,2025-02-01,19:07,Uptown,Noodles,32,5.0,200
+2571,2025-01-17,09:20,Downtown,Burger,30,4.8,350
+2572,2025-02-26,11:33,Uptown,Pasta,51,4.1,250
+2573,2025-02-15,15:40,City Center,Taco,22,4.8,160
+2574,2025-04-23,17:21,Suburbs,Noodles,49,3.9,120
+2575,2025-04-07,07:43,Riverside,Salad,41,4.2,120
+2576,2025-04-15,17:31,Uptown,Burger,40,3.9,200
+2577,2025-04-10,16:43,City Center,Salad,28,5.0,200
+2578,2025-03-31,02:15,Industrial Zone,Kebab,49,4.0,300
+2579,2025-02-19,08:58,Riverside,Pasta,47,4.0,160
+2580,2025-02-07,00:51,Uptown,Kebab,24,4.7,160
+2581,2025-01-17,03:20,Riverside,Pasta,43,4.4,200
+2582,2025-01-22,06:18,City Center,Pizza,10,5.0,200
+2583,2025-03-27,00:24,Uptown,Biryani,34,4.0,200
+2584,2025-02-20,07:16,Uptown,Taco,51,3.6,250
+2585,2025-04-25,17:42,Uptown,Pizza,47,3.6,200
+2586,2025-02-20,00:46,Riverside,Fried Rice,42,3.9,160
+2587,2025-04-10,12:33,Riverside,Sandwich,41,4.4,250
+2588,2025-01-19,10:26,Suburbs,Noodles,43,3.9,160
+2589,2025-03-10,12:35,Downtown,Noodles,40,4.6,200
+2590,2025-02-21,09:20,Downtown,Salad,19,5.0,250
+2591,2025-03-20,01:45,Suburbs,Salad,44,5.0,250
+2592,2025-02-19,18:51,Downtown,Sandwich,36,4.3,200
+2593,2025-01-06,07:23,Suburbs,Biryani,40,3.7,120
+2594,2025-01-07,07:07,Downtown,Kebab,39,4.1,200
+2595,2025-01-09,20:25,Suburbs,Fried Rice,53,3.8,120
+2596,2025-02-25,06:53,Uptown,Noodles,30,4.4,160
+2597,2025-01-16,16:32,Suburbs,Noodles,28,4.5,160
+2598,2025-03-03,10:05,Downtown,Paneer Butter Masala,35,4.8,200
+2599,2025-01-28,13:13,Suburbs,Pizza,44,4.6,200
+2600,2025-02-27,11:34,Industrial Zone,Pasta,48,4.2,350
+2601,2025-03-19,05:09,City Center,Sushi,23,5.0,200
+2602,2025-02-22,21:10,Riverside,Kebab,36,4.2,250
+2603,2025-01-11,13:11,Downtown,Sushi,31,4.5,120
+2604,2025-02-20,05:50,Industrial Zone,Paneer Butter Masala,41,4.1,350
+2605,2025-02-17,09:20,Downtown,Salad,15,5.0,160
+2606,2025-02-02,17:26,Uptown,Sandwich,32,4.1,160
+2607,2025-03-20,12:35,Riverside,Kebab,33,4.6,250
+2608,2025-04-21,10:19,Suburbs,Burger,42,3.7,250
+2609,2025-02-10,09:28,Suburbs,Pizza,43,3.3,350
+2610,2025-01-14,04:46,Uptown,Pasta,30,4.4,250
+2611,2025-01-25,08:27,Downtown,Sandwich,25,5.0,120
+2612,2025-03-09,12:54,Riverside,Salad,27,4.4,200
+2613,2025-01-28,07:41,Downtown,Kebab,19,5.0,120
+2614,2025-02-12,09:18,Suburbs,Burger,58,3.8,250
+2615,2025-01-17,17:03,Suburbs,Sushi,45,4.1,350
+2616,2025-03-01,00:04,Uptown,Sandwich,41,5.0,120
+2617,2025-03-15,02:48,Downtown,Salad,10,5.0,160
+2618,2025-02-13,11:36,City Center,Noodles,12,5.0,300
+2619,2025-03-27,17:46,Suburbs,Fried Rice,52,4.2,160
+2620,2025-04-26,13:55,Industrial Zone,Pasta,38,4.7,160
+2621,2025-02-05,01:30,Uptown,Taco,53,3.5,160
+2622,2025-04-15,17:41,Downtown,Noodles,27,4.9,120
+2623,2025-01-25,16:13,Uptown,Burger,45,4.5,200
+2624,2025-01-26,15:38,City Center,Paneer Butter Masala,26,5.0,350
+2625,2025-01-08,16:06,Downtown,Salad,35,4.4,160
+2626,2025-03-15,16:33,Downtown,Sushi,28,4.7,200
+2627,2025-03-18,15:32,Uptown,Fried Rice,36,4.3,250
+2628,2025-04-30,18:54,City Center,Taco,21,4.7,250
+2629,2025-02-15,03:04,City Center,Biryani,29,4.7,160
+2630,2025-01-19,13:14,Industrial Zone,Fried Rice,61,3.3,250
+2631,2025-02-12,01:08,City Center,Noodles,23,5.0,120
+2632,2025-02-20,08:19,Suburbs,Sandwich,39,4.7,200
+2633,2025-04-08,19:33,Downtown,Noodles,24,5.0,120
+2634,2025-04-15,23:50,City Center,Fried Rice,10,4.6,200
+2635,2025-03-21,18:06,Downtown,Taco,26,4.9,250
+2636,2025-03-20,19:50,Downtown,Sandwich,36,5.0,250
+2637,2025-01-26,17:31,Uptown,Sushi,36,4.4,300
+2638,2025-03-03,00:11,Suburbs,Sandwich,48,3.9,300
+2639,2025-01-18,02:59,Downtown,Sushi,15,4.9,120
+2640,2025-02-26,14:46,Uptown,Sushi,31,4.3,160
+2641,2025-03-04,15:16,Riverside,Sushi,35,4.1,200
+2642,2025-01-19,20:42,Suburbs,Pasta,40,4.3,300
+2643,2025-04-02,20:46,Industrial Zone,Pasta,55,4.1,350
+2644,2025-04-26,23:36,Uptown,Sushi,50,4.4,300
+2645,2025-02-07,10:09,Downtown,Sandwich,26,4.2,250
+2646,2025-04-18,17:51,Downtown,Pizza,36,4.4,120
+2647,2025-02-21,17:48,Uptown,Kebab,32,4.7,250
+2648,2025-02-20,05:56,Uptown,Fried Rice,32,4.6,160
+2649,2025-01-30,21:21,City Center,Salad,17,4.9,250
+2650,2025-03-18,09:21,Uptown,Burger,39,4.3,120
+2651,2025-01-14,23:56,Riverside,Biryani,36,4.1,200
+2652,2025-02-21,03:04,Industrial Zone,Pasta,53,3.9,120
+2653,2025-03-29,20:31,City Center,Taco,29,4.9,200
+2654,2025-03-05,12:01,Suburbs,Sandwich,56,3.4,300
+2655,2025-04-15,11:33,Suburbs,Fried Rice,42,4.4,200
+2656,2025-01-01,02:23,Uptown,Sushi,39,4.4,300
+2657,2025-04-21,04:08,Suburbs,Sandwich,38,4.5,200
+2658,2025-01-24,17:29,Suburbs,Paneer Butter Masala,55,4.2,200
+2659,2025-04-22,11:56,Uptown,Taco,31,4.7,350
+2660,2025-01-27,16:23,Downtown,Pasta,35,4.2,200
+2661,2025-03-04,18:27,Suburbs,Salad,46,3.5,350
+2662,2025-04-13,22:45,Industrial Zone,Sushi,44,4.0,300
+2663,2025-03-29,04:15,Industrial Zone,Kebab,56,3.7,300
+2664,2025-01-12,12:11,Suburbs,Fried Rice,46,3.9,300
+2665,2025-04-20,19:45,Suburbs,Salad,37,4.8,250
+2666,2025-04-24,02:57,Riverside,Salad,46,3.7,160
+2667,2025-03-02,21:39,Riverside,Noodles,38,4.5,250
+2668,2025-03-06,04:48,Suburbs,Fried Rice,48,4.0,120
+2669,2025-04-24,14:16,Riverside,Salad,27,4.7,160
+2670,2025-03-03,16:26,Suburbs,Paneer Butter Masala,46,4.2,250
+2671,2025-03-11,04:59,Riverside,Fried Rice,26,4.8,250
+2672,2025-03-15,16:09,Suburbs,Pizza,47,3.5,120
+2673,2025-02-15,14:31,Industrial Zone,Fried Rice,47,4.4,250
+2674,2025-03-12,18:24,Suburbs,Fried Rice,47,4.1,250
+2675,2025-01-31,20:27,Riverside,Sushi,48,4.3,160
+2676,2025-02-13,07:05,Uptown,Burger,42,4.3,250
+2677,2025-01-25,07:49,City Center,Fried Rice,31,4.4,160
+2678,2025-03-10,11:19,City Center,Sandwich,26,4.4,160
+2679,2025-03-01,06:45,Downtown,Sushi,35,4.5,200
+2680,2025-04-29,21:06,Downtown,Sushi,42,4.3,160
+2681,2025-01-25,11:14,Riverside,Sushi,41,4.5,160
+2682,2025-04-27,16:07,Suburbs,Paneer Butter Masala,42,4.3,350
+2683,2025-01-09,09:51,Suburbs,Fried Rice,48,4.5,160
+2684,2025-01-21,06:38,Downtown,Sandwich,41,4.4,120
+2685,2025-01-07,23:41,Downtown,Pasta,29,4.5,250
+2686,2025-04-23,20:45,City Center,Taco,31,5.0,350
+2687,2025-01-31,20:12,Downtown,Sandwich,29,4.4,160
+2688,2025-01-05,18:56,Suburbs,Pasta,51,4.4,350
+2689,2025-01-17,03:23,City Center,Pizza,32,4.5,160
+2690,2025-01-18,07:08,Suburbs,Salad,43,4.2,250
+2691,2025-03-22,19:18,Downtown,Paneer Butter Masala,23,5.0,300
+2692,2025-04-09,16:05,Industrial Zone,Biryani,68,2.7,200
+2693,2025-01-20,02:51,Suburbs,Salad,54,3.7,120
+2694,2025-03-02,02:37,Suburbs,Biryani,58,3.2,160
+2695,2025-04-23,05:29,Downtown,Biryani,33,5.0,250
+2696,2025-01-04,17:08,City Center,Taco,31,4.5,160
+2697,2025-03-16,20:11,Downtown,Burger,35,5.0,120
+2698,2025-02-19,19:25,Uptown,Burger,22,5.0,120
+2699,2025-03-18,10:59,Downtown,Biryani,23,4.6,120
+2700,2025-03-08,07:03,Suburbs,Taco,49,3.8,300
+2701,2025-02-05,06:55,City Center,Sandwich,11,5.0,160
+2702,2025-02-18,00:10,City Center,Biryani,11,5.0,200
+2703,2025-03-25,01:31,City Center,Biryani,19,5.0,250
+2704,2025-04-20,15:29,Riverside,Burger,51,3.7,300
+2705,2025-03-16,07:57,City Center,Paneer Butter Masala,16,5.0,200
+2706,2025-02-12,07:46,City Center,Pasta,19,5.0,350
+2707,2025-02-21,15:23,Suburbs,Pasta,54,4.4,300
+2708,2025-03-02,04:09,Downtown,Salad,17,5.0,300
+2709,2025-04-25,14:18,Suburbs,Pasta,57,3.9,250
+2710,2025-04-25,11:16,Downtown,Sushi,36,4.5,200
+2711,2025-01-19,10:38,Downtown,Noodles,31,4.8,300
+2712,2025-01-03,19:29,Downtown,Pasta,33,4.4,200
+2713,2025-04-13,21:10,Uptown,Paneer Butter Masala,37,4.3,120
+2714,2025-03-08,22:44,City Center,Pasta,21,4.6,300
+2715,2025-01-19,21:58,City Center,Paneer Butter Masala,28,5.0,350
+2716,2025-03-27,08:31,Uptown,Kebab,39,4.9,250
+2717,2025-03-04,20:12,Suburbs,Burger,32,4.5,200
+2718,2025-04-28,05:34,City Center,Pizza,30,4.9,350
+2719,2025-03-15,23:25,Suburbs,Taco,42,3.8,120
+2720,2025-03-12,07:44,Downtown,Sushi,31,4.5,160
+2721,2025-02-22,02:28,Downtown,Burger,16,5.0,350
+2722,2025-03-24,20:41,Uptown,Pasta,36,4.4,250
+2723,2025-03-18,16:26,City Center,Biryani,13,4.7,250
+2724,2025-03-28,17:39,Uptown,Biryani,22,5.0,250
+2725,2025-04-19,15:02,Suburbs,Biryani,52,3.9,200
+2726,2025-03-10,09:34,Industrial Zone,Pasta,53,3.8,350
+2727,2025-04-09,03:26,Uptown,Noodles,21,5.0,250
+2728,2025-03-21,14:50,Downtown,Pasta,29,4.9,160
+2729,2025-01-24,13:44,Uptown,Sandwich,47,3.6,120
+2730,2025-04-17,06:21,Suburbs,Fried Rice,39,3.6,300
+2731,2025-03-27,21:53,Downtown,Biryani,22,4.2,160
+2732,2025-03-31,13:43,Downtown,Taco,35,4.3,120
+2733,2025-04-06,05:04,Uptown,Kebab,32,4.7,250
+2734,2025-02-16,10:25,Downtown,Sandwich,40,4.7,160
+2735,2025-01-15,18:53,Riverside,Paneer Butter Masala,43,3.5,120
+2736,2025-03-26,17:54,Uptown,Paneer Butter Masala,39,4.6,350
+2737,2025-01-10,08:13,Industrial Zone,Pasta,43,3.9,160
+2738,2025-03-14,03:58,Downtown,Fried Rice,38,5.0,200
+2739,2025-01-24,23:35,Downtown,Paneer Butter Masala,37,4.0,250
+2740,2025-04-18,05:03,City Center,Salad,18,4.9,300
+2741,2025-03-16,21:24,Uptown,Burger,31,4.2,250
+2742,2025-03-27,14:09,Industrial Zone,Sushi,49,4.3,120
+2743,2025-01-16,05:09,City Center,Pasta,17,5.0,120
+2744,2025-02-17,19:32,Uptown,Biryani,34,4.3,250
+2745,2025-01-06,02:35,Uptown,Paneer Butter Masala,38,4.4,160
+2746,2025-04-21,10:02,Suburbs,Taco,49,4.5,120
+2747,2025-04-11,21:30,Uptown,Biryani,36,4.3,200
+2748,2025-03-24,16:27,City Center,Sushi,10,5.0,200
+2749,2025-03-11,05:04,Industrial Zone,Fried Rice,57,3.7,120
+2750,2025-02-01,08:26,Riverside,Sandwich,23,5.0,160
+2751,2025-02-05,22:14,Downtown,Sandwich,29,4.8,120
+2752,2025-01-16,11:23,Suburbs,Taco,44,3.9,160
+2753,2025-03-20,08:38,Suburbs,Burger,42,3.6,250
+2754,2025-01-22,09:24,Downtown,Salad,34,4.4,160
+2755,2025-04-15,19:20,City Center,Fried Rice,10,5.0,120
+2756,2025-04-10,14:57,Suburbs,Biryani,45,4.2,120
+2757,2025-04-05,14:28,Uptown,Paneer Butter Masala,37,4.4,250
+2758,2025-02-21,15:58,Downtown,Pizza,34,4.7,120
+2759,2025-03-05,14:28,City Center,Burger,17,4.5,120
+2760,2025-03-19,11:57,City Center,Biryani,29,4.3,350
+2761,2025-04-07,19:28,Uptown,Paneer Butter Masala,28,4.5,300
+2762,2025-01-27,12:57,City Center,Sushi,29,4.9,200
+2763,2025-01-27,20:18,Uptown,Fried Rice,38,4.3,200
+2764,2025-02-18,09:50,Suburbs,Salad,46,4.1,200
+2765,2025-01-04,20:58,Downtown,Biryani,25,5.0,350
+2766,2025-04-27,04:00,Industrial Zone,Burger,49,4.1,200
+2767,2025-04-02,07:47,Uptown,Biryani,23,4.8,160
+2768,2025-01-02,15:54,Suburbs,Burger,37,4.1,200
+2769,2025-01-31,21:50,Uptown,Biryani,23,5.0,350
+2770,2025-01-22,17:26,Downtown,Paneer Butter Masala,21,5.0,200
+2771,2025-02-08,19:03,Uptown,Fried Rice,45,4.1,200
+2772,2025-01-05,03:50,Suburbs,Taco,44,4.5,250
+2773,2025-04-12,01:17,City Center,Pizza,24,4.7,200
+2774,2025-04-09,23:21,Downtown,Biryani,21,5.0,350
+2775,2025-02-21,04:21,Riverside,Taco,52,4.5,250
+2776,2025-01-29,20:52,Uptown,Kebab,37,4.4,200
+2777,2025-03-30,21:09,Riverside,Burger,45,4.1,120
+2778,2025-03-27,16:50,Downtown,Taco,23,3.9,300
+2779,2025-04-19,20:22,Uptown,Biryani,45,4.0,160
+2780,2025-03-28,06:32,Downtown,Salad,19,5.0,160
+2781,2025-02-13,12:17,Suburbs,Pizza,46,4.1,250
+2782,2025-01-09,19:39,Suburbs,Pizza,38,4.7,250
+2783,2025-01-06,20:26,City Center,Biryani,24,4.7,200
+2784,2025-02-11,06:11,Uptown,Pizza,28,5.0,300
+2785,2025-01-15,13:23,Downtown,Sandwich,20,5.0,200
+2786,2025-02-21,03:41,Suburbs,Paneer Butter Masala,46,4.2,200
+2787,2025-04-22,11:22,Uptown,Kebab,35,4.7,120
+2788,2025-01-22,22:23,Suburbs,Pizza,50,4.3,160
+2789,2025-02-23,12:05,Riverside,Sushi,36,4.1,160
+2790,2025-02-12,17:05,Industrial Zone,Taco,66,3.2,250
+2791,2025-04-13,04:44,Suburbs,Pizza,60,3.4,200
+2792,2025-01-31,02:41,Suburbs,Burger,44,4.3,300
+2793,2025-01-15,12:00,Industrial Zone,Pasta,57,3.6,200
+2794,2025-02-20,12:37,Downtown,Kebab,50,4.1,250
+2795,2025-01-26,21:44,City Center,Paneer Butter Masala,21,4.7,160
+2796,2025-01-25,03:27,City Center,Pasta,26,4.8,160
+2797,2025-02-08,17:12,Riverside,Taco,27,4.8,160
+2798,2025-03-25,01:11,Downtown,Sandwich,17,4.9,300
+2799,2025-04-28,08:37,Riverside,Paneer Butter Masala,39,4.3,120
+2800,2025-03-26,18:01,Uptown,Pizza,34,4.4,250
+2801,2025-02-04,12:41,Suburbs,Burger,33,4.8,200
+2802,2025-02-27,18:33,Riverside,Sandwich,51,4.4,200
+2803,2025-03-04,08:28,Suburbs,Salad,52,3.9,160
+2804,2025-01-15,14:40,Riverside,Pasta,34,4.4,250
+2805,2025-03-11,15:48,Downtown,Salad,27,4.7,250
+2806,2025-04-10,11:06,Suburbs,Biryani,54,3.8,160
+2807,2025-04-11,20:40,Downtown,Sushi,24,5.0,120
+2808,2025-04-24,16:31,City Center,Salad,25,5.0,200
+2809,2025-01-10,04:47,Uptown,Kebab,41,4.3,350
+2810,2025-04-29,21:11,Riverside,Pizza,48,4.3,300
+2811,2025-01-01,00:31,Riverside,Salad,53,3.7,160
+2812,2025-04-21,18:46,Downtown,Pasta,20,5.0,160
+2813,2025-03-24,03:57,Uptown,Burger,32,5.0,120
+2814,2025-03-22,21:29,Uptown,Fried Rice,42,4.1,350
+2815,2025-02-27,06:19,Downtown,Biryani,31,4.7,120
+2816,2025-01-14,03:24,City Center,Pizza,12,5.0,120
+2817,2025-01-03,14:25,Downtown,Burger,28,4.8,250
+2818,2025-01-21,16:28,Riverside,Sushi,40,4.3,160
+2819,2025-04-18,23:53,Downtown,Sandwich,23,4.5,200
+2820,2025-01-20,08:10,Industrial Zone,Sandwich,54,3.5,120
+2821,2025-03-28,23:42,Downtown,Kebab,24,4.9,160
+2822,2025-02-03,14:27,City Center,Kebab,15,5.0,160
+2823,2025-04-07,23:20,City Center,Burger,34,4.6,160
+2824,2025-03-02,22:26,City Center,Pasta,10,5.0,160
+2825,2025-01-31,07:54,City Center,Sushi,21,4.6,200
+2826,2025-03-26,07:48,Industrial Zone,Biryani,61,4.1,250
+2827,2025-02-25,12:45,Uptown,Kebab,21,4.8,350
+2828,2025-01-01,19:51,City Center,Sushi,24,5.0,120
+2829,2025-02-01,06:27,Suburbs,Pizza,49,3.2,300
+2830,2025-02-16,19:17,Industrial Zone,Pasta,49,4.2,200
+2831,2025-02-20,22:31,Uptown,Biryani,29,4.5,350
+2832,2025-01-10,14:43,Uptown,Paneer Butter Masala,25,4.6,160
+2833,2025-04-23,21:39,Suburbs,Kebab,54,4.0,300
+2834,2025-03-01,19:59,Uptown,Kebab,45,4.1,250
+2835,2025-01-19,01:10,Suburbs,Pizza,45,4.3,200
+2836,2025-03-31,14:52,Downtown,Pizza,21,4.6,250
+2837,2025-04-03,04:19,Suburbs,Biryani,51,3.7,250
+2838,2025-03-11,06:18,Downtown,Kebab,26,4.6,200
+2839,2025-02-09,03:32,Suburbs,Pasta,46,3.8,200
+2840,2025-04-22,18:30,City Center,Sandwich,19,4.8,160
+2841,2025-01-22,12:06,Uptown,Burger,39,4.6,300
+2842,2025-03-10,00:45,City Center,Fried Rice,23,4.6,200
+2843,2025-03-20,10:32,Industrial Zone,Salad,52,4.0,350
+2844,2025-03-04,23:35,Downtown,Paneer Butter Masala,30,4.7,200
+2845,2025-01-14,18:13,Downtown,Fried Rice,26,4.9,120
+2846,2025-01-23,21:48,Suburbs,Paneer Butter Masala,47,4.1,160
+2847,2025-04-14,21:42,Industrial Zone,Pizza,52,4.1,120
+2848,2025-02-21,03:05,Suburbs,Pasta,43,4.3,160
+2849,2025-01-04,18:49,Downtown,Sandwich,24,4.2,120
+2850,2025-01-09,13:04,Downtown,Biryani,51,3.7,300
+2851,2025-03-16,08:55,Suburbs,Sandwich,41,4.9,250
+2852,2025-02-20,21:38,Suburbs,Sushi,45,4.1,200
+2853,2025-04-03,11:00,Suburbs,Sandwich,50,4.1,160
+2854,2025-01-25,23:31,City Center,Paneer Butter Masala,10,5.0,300
+2855,2025-02-24,21:37,Suburbs,Pizza,52,4.3,200
+2856,2025-04-01,22:28,Suburbs,Paneer Butter Masala,53,4.0,350
+2857,2025-03-17,04:47,City Center,Sandwich,16,5.0,160
+2858,2025-02-28,20:28,Downtown,Salad,37,4.6,300
+2859,2025-01-05,05:07,Suburbs,Burger,50,3.6,300
+2860,2025-03-26,07:07,Riverside,Salad,46,3.8,120
+2861,2025-03-07,10:06,Downtown,Pasta,28,5.0,200
+2862,2025-03-14,18:27,Uptown,Fried Rice,28,4.9,120
+2863,2025-01-27,21:09,Downtown,Kebab,27,4.7,120
+2864,2025-01-11,19:08,Riverside,Burger,43,4.2,160
+2865,2025-04-28,14:11,City Center,Sandwich,18,5.0,120
+2866,2025-04-15,23:05,Riverside,Sandwich,37,4.5,350
+2867,2025-03-03,20:30,Downtown,Fried Rice,23,4.7,160
+2868,2025-02-14,08:25,Industrial Zone,Sushi,66,2.8,300
+2869,2025-04-03,16:43,Uptown,Biryani,47,3.8,160
+2870,2025-02-02,21:17,City Center,Kebab,30,4.7,200
+2871,2025-04-18,17:15,Riverside,Taco,44,3.8,200
+2872,2025-04-06,15:38,Uptown,Biryani,47,4.3,350
+2873,2025-01-03,04:08,Downtown,Salad,39,3.9,250
+2874,2025-03-14,13:33,Uptown,Noodles,24,4.7,120
+2875,2025-01-22,07:32,Downtown,Biryani,34,4.6,200
+2876,2025-01-12,03:29,Suburbs,Taco,44,3.5,200
+2877,2025-04-25,11:18,Industrial Zone,Biryani,56,3.9,250
+2878,2025-04-14,22:32,Suburbs,Sushi,62,4.0,120
+2879,2025-02-19,04:17,Riverside,Kebab,48,4.8,250
+2880,2025-02-15,00:44,Downtown,Sushi,24,5.0,250
+2881,2025-02-22,03:16,City Center,Paneer Butter Masala,15,5.0,120
+2882,2025-01-14,19:19,Uptown,Kebab,42,4.1,200
+2883,2025-02-11,21:20,Industrial Zone,Sushi,47,4.4,300
+2884,2025-02-19,13:32,Downtown,Salad,34,4.7,250
+2885,2025-04-28,09:46,Uptown,Pizza,34,4.7,350
+2886,2025-02-22,00:55,Suburbs,Sushi,40,4.0,120
+2887,2025-02-07,16:42,Downtown,Kebab,23,5.0,300
+2888,2025-01-05,14:33,Industrial Zone,Burger,49,4.3,200
+2889,2025-03-30,12:41,Industrial Zone,Salad,51,3.8,200
+2890,2025-01-21,19:18,City Center,Taco,17,5.0,160
+2891,2025-03-07,16:06,Suburbs,Sushi,45,3.8,250
+2892,2025-01-03,21:33,Downtown,Pasta,38,4.5,250
+2893,2025-03-30,16:37,City Center,Taco,20,5.0,250
+2894,2025-02-24,19:12,City Center,Pasta,22,5.0,250
+2895,2025-02-06,17:52,Riverside,Pizza,46,4.7,200
+2896,2025-01-23,02:12,Suburbs,Paneer Butter Masala,54,3.9,350
+2897,2025-02-09,16:32,City Center,Sandwich,10,5.0,160
+2898,2025-01-31,00:06,Uptown,Biryani,45,4.2,200
+2899,2025-04-20,09:21,City Center,Paneer Butter Masala,19,4.8,120
+2900,2025-03-30,22:41,City Center,Salad,21,5.0,160
+2901,2025-04-23,12:00,Riverside,Fried Rice,42,4.3,120
+2902,2025-02-23,22:48,Uptown,Kebab,48,4.6,200
+2903,2025-03-07,16:07,City Center,Taco,20,4.9,350
+2904,2025-02-26,20:18,Suburbs,Taco,39,4.8,200
+2905,2025-01-04,20:38,Downtown,Fried Rice,29,4.8,250
+2906,2025-04-29,15:47,Uptown,Pizza,35,4.4,250
+2907,2025-03-13,21:41,Industrial Zone,Paneer Butter Masala,55,3.9,250
+2908,2025-04-30,12:06,Suburbs,Burger,34,4.3,250
+2909,2025-03-15,20:08,Downtown,Biryani,28,5.0,250
+2910,2025-04-06,12:25,Downtown,Salad,29,5.0,200
+2911,2025-01-19,22:35,Downtown,Salad,21,4.6,160
+2912,2025-04-12,14:54,Industrial Zone,Noodles,59,3.7,160
+2913,2025-02-22,23:21,Suburbs,Paneer Butter Masala,42,3.5,120
+2914,2025-01-23,01:13,City Center,Burger,25,4.8,120
+2915,2025-03-13,03:43,City Center,Biryani,25,4.4,350
+2916,2025-03-23,22:56,Downtown,Kebab,27,5.0,250
+2917,2025-01-19,00:30,Industrial Zone,Salad,45,3.7,250
+2918,2025-02-28,01:53,Riverside,Noodles,44,3.8,300
+2919,2025-02-23,18:00,Downtown,Taco,10,5.0,200
+2920,2025-01-10,15:03,Suburbs,Noodles,57,3.3,120
+2921,2025-03-13,17:18,City Center,Pizza,11,5.0,300
+2922,2025-01-21,12:52,Downtown,Sandwich,20,5.0,350
+2923,2025-03-31,20:13,Riverside,Sushi,47,4.1,160
+2924,2025-04-16,02:00,Uptown,Sushi,20,5.0,120
+2925,2025-03-06,08:59,Riverside,Salad,44,4.2,120
+2926,2025-03-15,11:50,Downtown,Kebab,21,5.0,200
+2927,2025-02-03,00:47,Suburbs,Biryani,36,4.8,200
+2928,2025-03-20,15:14,City Center,Sandwich,16,5.0,120
+2929,2025-03-24,15:42,Downtown,Kebab,31,4.3,250
+2930,2025-03-02,18:00,Suburbs,Sandwich,47,3.7,250
+2931,2025-02-02,17:13,Uptown,Pizza,45,4.2,250
+2932,2025-03-12,19:31,Uptown,Fried Rice,19,5.0,160
+2933,2025-01-06,12:20,Riverside,Paneer Butter Masala,30,4.7,250
+2934,2025-02-10,16:25,Suburbs,Kebab,47,3.9,200
+2935,2025-02-05,14:06,Uptown,Kebab,31,5.0,120
+2936,2025-04-07,02:22,Suburbs,Biryani,52,4.3,250
+2937,2025-03-12,20:21,Suburbs,Pizza,49,3.6,250
+2938,2025-01-25,14:21,Suburbs,Burger,52,4.6,200
+2939,2025-01-15,11:33,Downtown,Burger,17,4.6,120
+2940,2025-01-20,15:11,City Center,Taco,31,4.6,200
+2941,2025-01-02,21:06,Uptown,Burger,37,4.2,350
+2942,2025-01-25,05:39,Suburbs,Kebab,62,3.6,160
+2943,2025-03-17,18:55,Suburbs,Burger,48,4.1,250
+2944,2025-03-02,14:53,Riverside,Salad,28,4.5,160
+2945,2025-03-04,16:38,Industrial Zone,Taco,57,3.8,200
+2946,2025-01-04,16:32,City Center,Biryani,19,5.0,350
+2947,2025-02-13,13:18,Industrial Zone,Sandwich,45,4.3,160
+2948,2025-02-10,11:24,City Center,Pasta,36,4.8,250
+2949,2025-03-20,20:35,City Center,Taco,30,5.0,250
+2950,2025-01-06,05:49,Uptown,Sandwich,44,4.7,300
+2951,2025-03-13,06:44,Downtown,Pasta,35,5.0,250
+2952,2025-04-15,23:24,Riverside,Biryani,34,4.8,250
+2953,2025-01-03,16:02,Downtown,Pasta,27,5.0,350
+2954,2025-02-07,10:53,Industrial Zone,Pizza,39,4.3,200
+2955,2025-01-29,00:40,Downtown,Noodles,23,5.0,160
+2956,2025-04-22,02:16,Downtown,Pasta,41,4.7,200
+2957,2025-01-13,19:54,Downtown,Biryani,19,5.0,200
+2958,2025-03-23,18:00,Downtown,Sushi,43,3.5,200
+2959,2025-04-30,10:26,Uptown,Sushi,28,4.6,200
+2960,2025-02-20,10:56,Suburbs,Pasta,40,4.0,350
+2961,2025-01-29,15:35,City Center,Pasta,30,4.7,250
+2962,2025-04-28,04:24,Industrial Zone,Biryani,48,4.0,120
+2963,2025-01-22,18:12,Suburbs,Sushi,40,3.9,200
+2964,2025-03-25,12:19,City Center,Sandwich,27,4.5,300
+2965,2025-04-13,06:44,Suburbs,Paneer Butter Masala,54,3.5,120
+2966,2025-02-14,22:23,Industrial Zone,Kebab,50,3.7,200
+2967,2025-04-05,19:29,Downtown,Biryani,30,5.0,160
+2968,2025-02-03,06:10,Suburbs,Taco,57,4.2,200
+2969,2025-03-25,17:46,Suburbs,Paneer Butter Masala,35,4.5,250
+2970,2025-02-07,07:20,City Center,Burger,15,5.0,250
+2971,2025-01-21,21:08,Downtown,Biryani,25,5.0,160
+2972,2025-04-21,17:35,Suburbs,Noodles,42,4.9,200
+2973,2025-04-02,16:41,Uptown,Fried Rice,30,4.8,160
+2974,2025-02-14,12:03,Downtown,Kebab,29,4.3,160
+2975,2025-01-08,01:13,Downtown,Biryani,28,4.8,250
+2976,2025-02-28,09:35,City Center,Taco,26,5.0,120
+2977,2025-03-22,12:42,City Center,Pizza,15,5.0,300
+2978,2025-03-02,01:08,Industrial Zone,Fried Rice,58,3.8,300
+2979,2025-02-19,10:56,Suburbs,Burger,43,3.8,200
+2980,2025-03-28,01:44,Downtown,Kebab,42,4.4,350
+2981,2025-03-10,03:54,City Center,Taco,18,5.0,160
+2982,2025-01-17,14:37,Downtown,Salad,27,4.5,120
+2983,2025-03-20,03:36,City Center,Pasta,27,5.0,250
+2984,2025-02-22,05:07,Suburbs,Salad,29,4.8,250
+2985,2025-02-06,12:12,Uptown,Kebab,29,4.3,160
+2986,2025-02-12,01:10,Suburbs,Biryani,44,3.8,200
+2987,2025-04-24,07:13,City Center,Sandwich,11,5.0,120
+2988,2025-04-28,05:02,Suburbs,Taco,50,3.4,250
+2989,2025-02-20,07:26,Industrial Zone,Biryani,56,4.5,350
+2990,2025-01-06,19:01,Industrial Zone,Pizza,59,3.4,160
+2991,2025-01-27,11:50,Downtown,Paneer Butter Masala,24,4.9,250
+2992,2025-04-11,03:05,Riverside,Taco,47,4.2,120
+2993,2025-01-27,19:00,Downtown,Burger,28,4.4,200
+2994,2025-03-08,04:51,City Center,Pasta,25,3.9,120
+2995,2025-01-23,16:47,City Center,Pasta,15,5.0,250
+2996,2025-03-09,15:58,City Center,Kebab,18,4.7,200
+2997,2025-02-13,01:06,Downtown,Burger,29,4.9,200
+2998,2025-02-18,13:02,Riverside,Pasta,38,4.0,160
+2999,2025-01-01,13:40,Uptown,Kebab,23,4.9,200
+3000,2025-04-02,01:52,Uptown,Sushi,40,4.1,250
